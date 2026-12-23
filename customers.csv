@@ -1,0 +1,3501 @@
+customer_id,state,region,city_tier
+C00001,Meghalaya,Northeast,Tier 3
+C00002,Uttar Pradesh,North,Tier 1
+C00003,Bihar,East,Tier 3
+C00004,Jharkhand,East,Tier 3
+C00005,Assam,Northeast,Tier 2
+C00006,Maharashtra,West,Tier 1
+C00007,Uttar Pradesh,North,Tier 1
+C00008,Madhya Pradesh,Central,Tier 3
+C00009,Kerala,South,Tier 1
+C00010,Uttar Pradesh,North,Tier 3
+C00011,Punjab,North,Tier 1
+C00012,Delhi,North,Tier 1
+C00013,Gujarat,West,Tier 2
+C00014,Gujarat,West,Tier 1
+C00015,Assam,Northeast,Tier 1
+C00016,Karnataka,South,Tier 1
+C00017,Maharashtra,West,Tier 1
+C00018,Karnataka,South,Tier 1
+C00019,Uttar Pradesh,North,Tier 2
+C00020,Delhi,North,Tier 1
+C00021,Delhi,North,Tier 1
+C00022,Tamil Nadu,South,Tier 1
+C00023,Tamil Nadu,South,Tier 1
+C00024,Odisha,East,Tier 3
+C00025,Maharashtra,West,Tier 1
+C00026,Karnataka,South,Tier 1
+C00027,Uttar Pradesh,North,Tier 1
+C00028,Karnataka,South,Tier 1
+C00029,Chhattisgarh,Central,Tier 3
+C00030,Madhya Pradesh,Central,Tier 1
+C00031,West Bengal,East,Tier 3
+C00032,Bihar,East,Tier 3
+C00033,Uttar Pradesh,North,Tier 2
+C00034,Tamil Nadu,South,Tier 3
+C00035,Bihar,East,Tier 2
+C00036,West Bengal,East,Tier 3
+C00037,Tamil Nadu,South,Tier 2
+C00038,Jharkhand,East,Tier 3
+C00039,Jharkhand,East,Tier 3
+C00040,Uttar Pradesh,North,Tier 3
+C00041,Karnataka,South,Tier 3
+C00042,Uttar Pradesh,North,Tier 2
+C00043,Bihar,East,Tier 3
+C00044,Karnataka,South,Tier 1
+C00045,Tamil Nadu,South,Tier 2
+C00046,Karnataka,South,Tier 1
+C00047,Delhi,North,Tier 1
+C00048,Assam,Northeast,Tier 2
+C00049,Tamil Nadu,South,Tier 2
+C00050,Assam,Northeast,Tier 3
+C00051,Delhi,North,Tier 1
+C00052,Madhya Pradesh,Central,Tier 1
+C00053,Uttar Pradesh,North,Tier 2
+C00054,Uttar Pradesh,North,Tier 2
+C00055,West Bengal,East,Tier 2
+C00056,West Bengal,East,Tier 2
+C00057,Assam,Northeast,Tier 3
+C00058,Chhattisgarh,Central,Tier 1
+C00059,Madhya Pradesh,Central,Tier 3
+C00060,Telangana,South,Tier 2
+C00061,Punjab,North,Tier 2
+C00062,Gujarat,West,Tier 1
+C00063,Punjab,North,Tier 3
+C00064,Uttar Pradesh,North,Tier 2
+C00065,Telangana,South,Tier 1
+C00066,Tamil Nadu,South,Tier 2
+C00067,Maharashtra,West,Tier 1
+C00068,Karnataka,South,Tier 1
+C00069,Jharkhand,East,Tier 3
+C00070,Telangana,South,Tier 1
+C00071,Maharashtra,West,Tier 2
+C00072,Maharashtra,West,Tier 3
+C00073,Gujarat,West,Tier 3
+C00074,Bihar,East,Tier 2
+C00075,Assam,Northeast,Tier 3
+C00076,Punjab,North,Tier 2
+C00077,Assam,Northeast,Tier 2
+C00078,Jharkhand,East,Tier 1
+C00079,Gujarat,West,Tier 2
+C00080,West Bengal,East,Tier 3
+C00081,Telangana,South,Tier 3
+C00082,Tamil Nadu,South,Tier 3
+C00083,Kerala,South,Tier 3
+C00084,Assam,Northeast,Tier 2
+C00085,Gujarat,West,Tier 3
+C00086,Chhattisgarh,Central,Tier 2
+C00087,Uttar Pradesh,North,Tier 2
+C00088,West Bengal,East,Tier 1
+C00089,Uttar Pradesh,North,Tier 2
+C00090,Delhi,North,Tier 1
+C00091,Maharashtra,West,Tier 1
+C00092,Kerala,South,Tier 3
+C00093,Uttar Pradesh,North,Tier 2
+C00094,Karnataka,South,Tier 2
+C00095,Meghalaya,Northeast,Tier 3
+C00096,Uttar Pradesh,North,Tier 3
+C00097,Bihar,East,Tier 3
+C00098,Tamil Nadu,South,Tier 2
+C00099,Maharashtra,West,Tier 3
+C00100,Delhi,North,Tier 1
+C00101,Maharashtra,West,Tier 1
+C00102,Delhi,North,Tier 1
+C00103,Odisha,East,Tier 2
+C00104,Bihar,East,Tier 3
+C00105,Tamil Nadu,South,Tier 2
+C00106,Delhi,North,Tier 1
+C00107,Telangana,South,Tier 2
+C00108,Telangana,South,Tier 1
+C00109,Telangana,South,Tier 1
+C00110,Maharashtra,West,Tier 1
+C00111,Uttar Pradesh,North,Tier 2
+C00112,Karnataka,South,Tier 2
+C00113,West Bengal,East,Tier 1
+C00114,Tamil Nadu,South,Tier 1
+C00115,Uttar Pradesh,North,Tier 3
+C00116,Bihar,East,Tier 2
+C00117,Karnataka,South,Tier 1
+C00118,Tamil Nadu,South,Tier 1
+C00119,Kerala,South,Tier 2
+C00120,Delhi,North,Tier 1
+C00121,Tamil Nadu,South,Tier 2
+C00122,Maharashtra,West,Tier 1
+C00123,Delhi,North,Tier 1
+C00124,Kerala,South,Tier 2
+C00125,Assam,Northeast,Tier 1
+C00126,Uttar Pradesh,North,Tier 2
+C00127,Tamil Nadu,South,Tier 1
+C00128,Tamil Nadu,South,Tier 1
+C00129,Uttar Pradesh,North,Tier 2
+C00130,Telangana,South,Tier 3
+C00131,Tamil Nadu,South,Tier 1
+C00132,Delhi,North,Tier 1
+C00133,Maharashtra,West,Tier 2
+C00134,Punjab,North,Tier 2
+C00135,Uttar Pradesh,North,Tier 2
+C00136,Karnataka,South,Tier 1
+C00137,Delhi,North,Tier 1
+C00138,Meghalaya,Northeast,Tier 3
+C00139,Uttar Pradesh,North,Tier 3
+C00140,Telangana,South,Tier 2
+C00141,Punjab,North,Tier 1
+C00142,Maharashtra,West,Tier 1
+C00143,Jharkhand,East,Tier 2
+C00144,Punjab,North,Tier 2
+C00145,Uttar Pradesh,North,Tier 2
+C00146,Maharashtra,West,Tier 1
+C00147,Tamil Nadu,South,Tier 2
+C00148,Assam,Northeast,Tier 2
+C00149,Chhattisgarh,Central,Tier 3
+C00150,Delhi,North,Tier 1
+C00151,Kerala,South,Tier 1
+C00152,Bihar,East,Tier 2
+C00153,Tamil Nadu,South,Tier 3
+C00154,Kerala,South,Tier 2
+C00155,Maharashtra,West,Tier 2
+C00156,Uttar Pradesh,North,Tier 3
+C00157,Kerala,South,Tier 2
+C00158,Karnataka,South,Tier 1
+C00159,West Bengal,East,Tier 3
+C00160,Karnataka,South,Tier 1
+C00161,Uttar Pradesh,North,Tier 2
+C00162,Telangana,South,Tier 2
+C00163,Gujarat,West,Tier 2
+C00164,Maharashtra,West,Tier 2
+C00165,Uttar Pradesh,North,Tier 1
+C00166,Assam,Northeast,Tier 3
+C00167,Tamil Nadu,South,Tier 3
+C00168,Madhya Pradesh,Central,Tier 2
+C00169,Delhi,North,Tier 1
+C00170,Karnataka,South,Tier 2
+C00171,Delhi,North,Tier 1
+C00172,West Bengal,East,Tier 3
+C00173,Delhi,North,Tier 1
+C00174,Maharashtra,West,Tier 2
+C00175,Kerala,South,Tier 2
+C00176,Uttar Pradesh,North,Tier 3
+C00177,Delhi,North,Tier 1
+C00178,Punjab,North,Tier 2
+C00179,Karnataka,South,Tier 2
+C00180,Gujarat,West,Tier 3
+C00181,Bihar,East,Tier 3
+C00182,Tamil Nadu,South,Tier 1
+C00183,Tamil Nadu,South,Tier 1
+C00184,Tamil Nadu,South,Tier 2
+C00185,West Bengal,East,Tier 3
+C00186,Gujarat,West,Tier 1
+C00187,Kerala,South,Tier 1
+C00188,Meghalaya,Northeast,Tier 3
+C00189,Telangana,South,Tier 1
+C00190,Chhattisgarh,Central,Tier 2
+C00191,Delhi,North,Tier 1
+C00192,Maharashtra,West,Tier 1
+C00193,Maharashtra,West,Tier 1
+C00194,Telangana,South,Tier 1
+C00195,Uttar Pradesh,North,Tier 3
+C00196,Delhi,North,Tier 1
+C00197,Jharkhand,East,Tier 3
+C00198,Maharashtra,West,Tier 1
+C00199,Gujarat,West,Tier 3
+C00200,Maharashtra,West,Tier 1
+C00201,Karnataka,South,Tier 1
+C00202,Uttar Pradesh,North,Tier 3
+C00203,Kerala,South,Tier 3
+C00204,Maharashtra,West,Tier 1
+C00205,Bihar,East,Tier 3
+C00206,Meghalaya,Northeast,Tier 3
+C00207,Telangana,South,Tier 1
+C00208,Tamil Nadu,South,Tier 2
+C00209,Madhya Pradesh,Central,Tier 3
+C00210,Maharashtra,West,Tier 1
+C00211,West Bengal,East,Tier 2
+C00212,Madhya Pradesh,Central,Tier 2
+C00213,Maharashtra,West,Tier 1
+C00214,Bihar,East,Tier 2
+C00215,Uttar Pradesh,North,Tier 2
+C00216,Gujarat,West,Tier 1
+C00217,Maharashtra,West,Tier 1
+C00218,Assam,Northeast,Tier 3
+C00219,Bihar,East,Tier 2
+C00220,West Bengal,East,Tier 1
+C00221,Telangana,South,Tier 1
+C00222,Uttar Pradesh,North,Tier 3
+C00223,Karnataka,South,Tier 1
+C00224,Gujarat,West,Tier 3
+C00225,Maharashtra,West,Tier 1
+C00226,West Bengal,East,Tier 2
+C00227,Karnataka,South,Tier 1
+C00228,Madhya Pradesh,Central,Tier 3
+C00229,Gujarat,West,Tier 1
+C00230,Tamil Nadu,South,Tier 1
+C00231,Kerala,South,Tier 3
+C00232,Uttar Pradesh,North,Tier 3
+C00233,Punjab,North,Tier 3
+C00234,Meghalaya,Northeast,Tier 2
+C00235,Gujarat,West,Tier 1
+C00236,Delhi,North,Tier 1
+C00237,Telangana,South,Tier 1
+C00238,West Bengal,East,Tier 2
+C00239,Kerala,South,Tier 1
+C00240,Karnataka,South,Tier 1
+C00241,Gujarat,West,Tier 1
+C00242,Maharashtra,West,Tier 1
+C00243,Maharashtra,West,Tier 1
+C00244,Assam,Northeast,Tier 1
+C00245,Maharashtra,West,Tier 3
+C00246,Delhi,North,Tier 1
+C00247,Uttar Pradesh,North,Tier 3
+C00248,Uttar Pradesh,North,Tier 3
+C00249,Maharashtra,West,Tier 1
+C00250,Odisha,East,Tier 2
+C00251,Karnataka,South,Tier 2
+C00252,Chhattisgarh,Central,Tier 3
+C00253,Karnataka,South,Tier 1
+C00254,Karnataka,South,Tier 2
+C00255,Bihar,East,Tier 2
+C00256,Maharashtra,West,Tier 1
+C00257,Kerala,South,Tier 1
+C00258,Karnataka,South,Tier 1
+C00259,Delhi,North,Tier 1
+C00260,Telangana,South,Tier 1
+C00261,Karnataka,South,Tier 1
+C00262,Uttar Pradesh,North,Tier 2
+C00263,Madhya Pradesh,Central,Tier 2
+C00264,Telangana,South,Tier 1
+C00265,Tamil Nadu,South,Tier 1
+C00266,Chhattisgarh,Central,Tier 2
+C00267,Kerala,South,Tier 1
+C00268,Maharashtra,West,Tier 2
+C00269,Bihar,East,Tier 2
+C00270,West Bengal,East,Tier 2
+C00271,Telangana,South,Tier 3
+C00272,Tamil Nadu,South,Tier 2
+C00273,Karnataka,South,Tier 3
+C00274,Tamil Nadu,South,Tier 2
+C00275,Madhya Pradesh,Central,Tier 3
+C00276,Uttar Pradesh,North,Tier 2
+C00277,Tamil Nadu,South,Tier 1
+C00278,Maharashtra,West,Tier 2
+C00279,Tamil Nadu,South,Tier 1
+C00280,Gujarat,West,Tier 2
+C00281,Maharashtra,West,Tier 2
+C00282,Delhi,North,Tier 1
+C00283,Karnataka,South,Tier 1
+C00284,Jharkhand,East,Tier 3
+C00285,Maharashtra,West,Tier 1
+C00286,Maharashtra,West,Tier 1
+C00287,Maharashtra,West,Tier 1
+C00288,Gujarat,West,Tier 1
+C00289,Karnataka,South,Tier 1
+C00290,Bihar,East,Tier 2
+C00291,Meghalaya,Northeast,Tier 3
+C00292,Tamil Nadu,South,Tier 1
+C00293,Kerala,South,Tier 2
+C00294,Delhi,North,Tier 1
+C00295,Punjab,North,Tier 1
+C00296,Delhi,North,Tier 1
+C00297,Tamil Nadu,South,Tier 1
+C00298,West Bengal,East,Tier 1
+C00299,Maharashtra,West,Tier 1
+C00300,Tamil Nadu,South,Tier 1
+C00301,Gujarat,West,Tier 1
+C00302,West Bengal,East,Tier 2
+C00303,Punjab,North,Tier 3
+C00304,Uttar Pradesh,North,Tier 3
+C00305,Karnataka,South,Tier 2
+C00306,Karnataka,South,Tier 1
+C00307,Punjab,North,Tier 3
+C00308,Bihar,East,Tier 3
+C00309,Karnataka,South,Tier 3
+C00310,Kerala,South,Tier 1
+C00311,Gujarat,West,Tier 2
+C00312,Jharkhand,East,Tier 2
+C00313,Bihar,East,Tier 3
+C00314,Maharashtra,West,Tier 2
+C00315,Madhya Pradesh,Central,Tier 2
+C00316,Uttar Pradesh,North,Tier 3
+C00317,Gujarat,West,Tier 1
+C00318,Delhi,North,Tier 1
+C00319,Jharkhand,East,Tier 3
+C00320,West Bengal,East,Tier 2
+C00321,Bihar,East,Tier 3
+C00322,Kerala,South,Tier 3
+C00323,Telangana,South,Tier 3
+C00324,Kerala,South,Tier 2
+C00325,West Bengal,East,Tier 3
+C00326,Maharashtra,West,Tier 1
+C00327,Chhattisgarh,Central,Tier 2
+C00328,Gujarat,West,Tier 1
+C00329,Odisha,East,Tier 3
+C00330,Uttar Pradesh,North,Tier 3
+C00331,Karnataka,South,Tier 2
+C00332,Uttar Pradesh,North,Tier 3
+C00333,Maharashtra,West,Tier 1
+C00334,Meghalaya,Northeast,Tier 3
+C00335,Delhi,North,Tier 1
+C00336,Gujarat,West,Tier 1
+C00337,Tamil Nadu,South,Tier 1
+C00338,Delhi,North,Tier 1
+C00339,Delhi,North,Tier 1
+C00340,Delhi,North,Tier 1
+C00341,Karnataka,South,Tier 1
+C00342,Gujarat,West,Tier 1
+C00343,Uttar Pradesh,North,Tier 3
+C00344,Madhya Pradesh,Central,Tier 3
+C00345,Tamil Nadu,South,Tier 1
+C00346,Karnataka,South,Tier 1
+C00347,Punjab,North,Tier 3
+C00348,Chhattisgarh,Central,Tier 2
+C00349,West Bengal,East,Tier 2
+C00350,Tamil Nadu,South,Tier 2
+C00351,Kerala,South,Tier 3
+C00352,Jharkhand,East,Tier 3
+C00353,Bihar,East,Tier 2
+C00354,Assam,Northeast,Tier 2
+C00355,Telangana,South,Tier 2
+C00356,Bihar,East,Tier 3
+C00357,Delhi,North,Tier 1
+C00358,Punjab,North,Tier 2
+C00359,Jharkhand,East,Tier 3
+C00360,Delhi,North,Tier 1
+C00361,Uttar Pradesh,North,Tier 3
+C00362,Gujarat,West,Tier 1
+C00363,Delhi,North,Tier 1
+C00364,Maharashtra,West,Tier 1
+C00365,Meghalaya,Northeast,Tier 3
+C00366,Kerala,South,Tier 3
+C00367,Assam,Northeast,Tier 2
+C00368,Uttar Pradesh,North,Tier 2
+C00369,Tamil Nadu,South,Tier 2
+C00370,Bihar,East,Tier 2
+C00371,Delhi,North,Tier 2
+C00372,Bihar,East,Tier 3
+C00373,Telangana,South,Tier 2
+C00374,Karnataka,South,Tier 1
+C00375,Delhi,North,Tier 1
+C00376,Punjab,North,Tier 3
+C00377,Bihar,East,Tier 3
+C00378,Madhya Pradesh,Central,Tier 3
+C00379,Gujarat,West,Tier 1
+C00380,Delhi,North,Tier 1
+C00381,Madhya Pradesh,Central,Tier 2
+C00382,Assam,Northeast,Tier 3
+C00383,Madhya Pradesh,Central,Tier 1
+C00384,Chhattisgarh,Central,Tier 3
+C00385,Delhi,North,Tier 1
+C00386,Delhi,North,Tier 1
+C00387,Telangana,South,Tier 1
+C00388,Maharashtra,West,Tier 1
+C00389,Maharashtra,West,Tier 2
+C00390,Jharkhand,East,Tier 3
+C00391,Delhi,North,Tier 1
+C00392,Uttar Pradesh,North,Tier 3
+C00393,Madhya Pradesh,Central,Tier 3
+C00394,Jharkhand,East,Tier 3
+C00395,Bihar,East,Tier 2
+C00396,Uttar Pradesh,North,Tier 2
+C00397,Tamil Nadu,South,Tier 2
+C00398,Gujarat,West,Tier 2
+C00399,Kerala,South,Tier 3
+C00400,Telangana,South,Tier 3
+C00401,Punjab,North,Tier 3
+C00402,Jharkhand,East,Tier 3
+C00403,West Bengal,East,Tier 3
+C00404,Madhya Pradesh,Central,Tier 2
+C00405,Telangana,South,Tier 2
+C00406,Telangana,South,Tier 3
+C00407,Delhi,North,Tier 1
+C00408,Telangana,South,Tier 1
+C00409,Punjab,North,Tier 3
+C00410,Maharashtra,West,Tier 2
+C00411,Maharashtra,West,Tier 2
+C00412,Telangana,South,Tier 2
+C00413,Delhi,North,Tier 1
+C00414,Bihar,East,Tier 3
+C00415,Delhi,North,Tier 1
+C00416,Uttar Pradesh,North,Tier 1
+C00417,Karnataka,South,Tier 2
+C00418,Karnataka,South,Tier 2
+C00419,West Bengal,East,Tier 1
+C00420,Odisha,East,Tier 2
+C00421,Bihar,East,Tier 3
+C00422,Gujarat,West,Tier 1
+C00423,Kerala,South,Tier 1
+C00424,Kerala,South,Tier 2
+C00425,Odisha,East,Tier 2
+C00426,Punjab,North,Tier 2
+C00427,Maharashtra,West,Tier 1
+C00428,Uttar Pradesh,North,Tier 3
+C00429,Maharashtra,West,Tier 1
+C00430,Odisha,East,Tier 3
+C00431,Bihar,East,Tier 2
+C00432,Karnataka,South,Tier 2
+C00433,West Bengal,East,Tier 2
+C00434,Meghalaya,Northeast,Tier 3
+C00435,Delhi,North,Tier 1
+C00436,Odisha,East,Tier 3
+C00437,Uttar Pradesh,North,Tier 1
+C00438,Karnataka,South,Tier 2
+C00439,Odisha,East,Tier 1
+C00440,Uttar Pradesh,North,Tier 2
+C00441,Assam,Northeast,Tier 2
+C00442,Telangana,South,Tier 3
+C00443,Maharashtra,West,Tier 1
+C00444,Karnataka,South,Tier 1
+C00445,West Bengal,East,Tier 1
+C00446,Uttar Pradesh,North,Tier 2
+C00447,Punjab,North,Tier 2
+C00448,Punjab,North,Tier 2
+C00449,Tamil Nadu,South,Tier 2
+C00450,Bihar,East,Tier 1
+C00451,Telangana,South,Tier 2
+C00452,Bihar,East,Tier 2
+C00453,Uttar Pradesh,North,Tier 3
+C00454,Delhi,North,Tier 1
+C00455,Assam,Northeast,Tier 2
+C00456,Tamil Nadu,South,Tier 2
+C00457,Chhattisgarh,Central,Tier 3
+C00458,West Bengal,East,Tier 2
+C00459,Uttar Pradesh,North,Tier 2
+C00460,Uttar Pradesh,North,Tier 3
+C00461,Maharashtra,West,Tier 1
+C00462,Maharashtra,West,Tier 1
+C00463,West Bengal,East,Tier 1
+C00464,Madhya Pradesh,Central,Tier 3
+C00465,Gujarat,West,Tier 3
+C00466,Delhi,North,Tier 2
+C00467,Gujarat,West,Tier 3
+C00468,Delhi,North,Tier 1
+C00469,Madhya Pradesh,Central,Tier 3
+C00470,Tamil Nadu,South,Tier 2
+C00471,Uttar Pradesh,North,Tier 1
+C00472,West Bengal,East,Tier 1
+C00473,Delhi,North,Tier 1
+C00474,Telangana,South,Tier 1
+C00475,West Bengal,East,Tier 1
+C00476,West Bengal,East,Tier 3
+C00477,Tamil Nadu,South,Tier 1
+C00478,Telangana,South,Tier 1
+C00479,Maharashtra,West,Tier 2
+C00480,Madhya Pradesh,Central,Tier 2
+C00481,Madhya Pradesh,Central,Tier 1
+C00482,Jharkhand,East,Tier 3
+C00483,West Bengal,East,Tier 3
+C00484,Assam,Northeast,Tier 2
+C00485,West Bengal,East,Tier 1
+C00486,Tamil Nadu,South,Tier 1
+C00487,Tamil Nadu,South,Tier 3
+C00488,Karnataka,South,Tier 1
+C00489,West Bengal,East,Tier 1
+C00490,Meghalaya,Northeast,Tier 3
+C00491,Madhya Pradesh,Central,Tier 2
+C00492,Delhi,North,Tier 1
+C00493,Gujarat,West,Tier 1
+C00494,Jharkhand,East,Tier 3
+C00495,Madhya Pradesh,Central,Tier 2
+C00496,Bihar,East,Tier 2
+C00497,Odisha,East,Tier 3
+C00498,Uttar Pradesh,North,Tier 3
+C00499,West Bengal,East,Tier 1
+C00500,Uttar Pradesh,North,Tier 1
+C00501,Gujarat,West,Tier 2
+C00502,West Bengal,East,Tier 1
+C00503,Meghalaya,Northeast,Tier 2
+C00504,Tamil Nadu,South,Tier 1
+C00505,Bihar,East,Tier 3
+C00506,Karnataka,South,Tier 1
+C00507,Karnataka,South,Tier 1
+C00508,Delhi,North,Tier 1
+C00509,Tamil Nadu,South,Tier 1
+C00510,Bihar,East,Tier 2
+C00511,Gujarat,West,Tier 1
+C00512,Uttar Pradesh,North,Tier 1
+C00513,Karnataka,South,Tier 1
+C00514,Gujarat,West,Tier 1
+C00515,Tamil Nadu,South,Tier 1
+C00516,Karnataka,South,Tier 1
+C00517,Maharashtra,West,Tier 2
+C00518,Tamil Nadu,South,Tier 3
+C00519,Maharashtra,West,Tier 1
+C00520,Karnataka,South,Tier 1
+C00521,Telangana,South,Tier 1
+C00522,Tamil Nadu,South,Tier 1
+C00523,Gujarat,West,Tier 2
+C00524,Uttar Pradesh,North,Tier 2
+C00525,Uttar Pradesh,North,Tier 2
+C00526,Maharashtra,West,Tier 2
+C00527,Gujarat,West,Tier 3
+C00528,Odisha,East,Tier 3
+C00529,Assam,Northeast,Tier 3
+C00530,Tamil Nadu,South,Tier 3
+C00531,Maharashtra,West,Tier 1
+C00532,Delhi,North,Tier 1
+C00533,Karnataka,South,Tier 1
+C00534,Maharashtra,West,Tier 1
+C00535,Karnataka,South,Tier 1
+C00536,Maharashtra,West,Tier 1
+C00537,Madhya Pradesh,Central,Tier 2
+C00538,Telangana,South,Tier 1
+C00539,Tamil Nadu,South,Tier 3
+C00540,Delhi,North,Tier 1
+C00541,Tamil Nadu,South,Tier 1
+C00542,Gujarat,West,Tier 2
+C00543,Jharkhand,East,Tier 2
+C00544,Assam,Northeast,Tier 2
+C00545,Uttar Pradesh,North,Tier 2
+C00546,Madhya Pradesh,Central,Tier 2
+C00547,Odisha,East,Tier 3
+C00548,Tamil Nadu,South,Tier 3
+C00549,Kerala,South,Tier 2
+C00550,Uttar Pradesh,North,Tier 1
+C00551,Telangana,South,Tier 2
+C00552,Uttar Pradesh,North,Tier 2
+C00553,West Bengal,East,Tier 1
+C00554,Jharkhand,East,Tier 2
+C00555,Karnataka,South,Tier 1
+C00556,Uttar Pradesh,North,Tier 1
+C00557,Bihar,East,Tier 2
+C00558,Gujarat,West,Tier 3
+C00559,Uttar Pradesh,North,Tier 1
+C00560,Tamil Nadu,South,Tier 2
+C00561,Tamil Nadu,South,Tier 2
+C00562,Uttar Pradesh,North,Tier 3
+C00563,Maharashtra,West,Tier 1
+C00564,Assam,Northeast,Tier 3
+C00565,Uttar Pradesh,North,Tier 3
+C00566,Punjab,North,Tier 1
+C00567,Maharashtra,West,Tier 1
+C00568,West Bengal,East,Tier 1
+C00569,Assam,Northeast,Tier 3
+C00570,Delhi,North,Tier 1
+C00571,Uttar Pradesh,North,Tier 2
+C00572,Maharashtra,West,Tier 1
+C00573,Uttar Pradesh,North,Tier 3
+C00574,Maharashtra,West,Tier 1
+C00575,Assam,Northeast,Tier 2
+C00576,Odisha,East,Tier 2
+C00577,Maharashtra,West,Tier 2
+C00578,Tamil Nadu,South,Tier 2
+C00579,Maharashtra,West,Tier 3
+C00580,Delhi,North,Tier 1
+C00581,Telangana,South,Tier 2
+C00582,Maharashtra,West,Tier 2
+C00583,Gujarat,West,Tier 2
+C00584,Delhi,North,Tier 1
+C00585,West Bengal,East,Tier 1
+C00586,Tamil Nadu,South,Tier 2
+C00587,Maharashtra,West,Tier 3
+C00588,Maharashtra,West,Tier 3
+C00589,Kerala,South,Tier 2
+C00590,Karnataka,South,Tier 3
+C00591,Delhi,North,Tier 1
+C00592,Uttar Pradesh,North,Tier 1
+C00593,Uttar Pradesh,North,Tier 3
+C00594,West Bengal,East,Tier 3
+C00595,Delhi,North,Tier 1
+C00596,Uttar Pradesh,North,Tier 2
+C00597,Uttar Pradesh,North,Tier 2
+C00598,Maharashtra,West,Tier 1
+C00599,Karnataka,South,Tier 3
+C00600,Tamil Nadu,South,Tier 1
+C00601,Maharashtra,West,Tier 1
+C00602,Gujarat,West,Tier 3
+C00603,West Bengal,East,Tier 3
+C00604,West Bengal,East,Tier 3
+C00605,West Bengal,East,Tier 1
+C00606,Tamil Nadu,South,Tier 3
+C00607,Tamil Nadu,South,Tier 1
+C00608,Kerala,South,Tier 1
+C00609,Karnataka,South,Tier 1
+C00610,Maharashtra,West,Tier 2
+C00611,Bihar,East,Tier 3
+C00612,Meghalaya,Northeast,Tier 3
+C00613,Madhya Pradesh,Central,Tier 1
+C00614,Karnataka,South,Tier 1
+C00615,Tamil Nadu,South,Tier 1
+C00616,Kerala,South,Tier 3
+C00617,Delhi,North,Tier 1
+C00618,Uttar Pradesh,North,Tier 2
+C00619,Delhi,North,Tier 2
+C00620,Gujarat,West,Tier 1
+C00621,Tamil Nadu,South,Tier 3
+C00622,Karnataka,South,Tier 3
+C00623,Punjab,North,Tier 1
+C00624,Uttar Pradesh,North,Tier 2
+C00625,Maharashtra,West,Tier 1
+C00626,Maharashtra,West,Tier 2
+C00627,Telangana,South,Tier 1
+C00628,Kerala,South,Tier 3
+C00629,Telangana,South,Tier 2
+C00630,Maharashtra,West,Tier 1
+C00631,Uttar Pradesh,North,Tier 3
+C00632,Tamil Nadu,South,Tier 3
+C00633,Punjab,North,Tier 2
+C00634,Uttar Pradesh,North,Tier 2
+C00635,Assam,Northeast,Tier 3
+C00636,Punjab,North,Tier 1
+C00637,Bihar,East,Tier 3
+C00638,Karnataka,South,Tier 2
+C00639,Jharkhand,East,Tier 2
+C00640,Delhi,North,Tier 1
+C00641,Maharashtra,West,Tier 2
+C00642,Punjab,North,Tier 1
+C00643,Bihar,East,Tier 2
+C00644,Tamil Nadu,South,Tier 1
+C00645,Karnataka,South,Tier 2
+C00646,Madhya Pradesh,Central,Tier 3
+C00647,Karnataka,South,Tier 2
+C00648,Bihar,East,Tier 3
+C00649,Maharashtra,West,Tier 1
+C00650,West Bengal,East,Tier 2
+C00651,Gujarat,West,Tier 2
+C00652,Uttar Pradesh,North,Tier 2
+C00653,Bihar,East,Tier 2
+C00654,Uttar Pradesh,North,Tier 2
+C00655,Maharashtra,West,Tier 1
+C00656,Delhi,North,Tier 1
+C00657,West Bengal,East,Tier 1
+C00658,Karnataka,South,Tier 1
+C00659,Punjab,North,Tier 1
+C00660,Chhattisgarh,Central,Tier 2
+C00661,Kerala,South,Tier 1
+C00662,Uttar Pradesh,North,Tier 2
+C00663,Bihar,East,Tier 2
+C00664,Bihar,East,Tier 3
+C00665,Uttar Pradesh,North,Tier 3
+C00666,Telangana,South,Tier 3
+C00667,Jharkhand,East,Tier 3
+C00668,Tamil Nadu,South,Tier 1
+C00669,Tamil Nadu,South,Tier 1
+C00670,Jharkhand,East,Tier 2
+C00671,Tamil Nadu,South,Tier 2
+C00672,Odisha,East,Tier 3
+C00673,Bihar,East,Tier 3
+C00674,West Bengal,East,Tier 1
+C00675,West Bengal,East,Tier 2
+C00676,Uttar Pradesh,North,Tier 2
+C00677,West Bengal,East,Tier 3
+C00678,Punjab,North,Tier 3
+C00679,Tamil Nadu,South,Tier 2
+C00680,Delhi,North,Tier 1
+C00681,Uttar Pradesh,North,Tier 3
+C00682,West Bengal,East,Tier 2
+C00683,Bihar,East,Tier 3
+C00684,Telangana,South,Tier 1
+C00685,Madhya Pradesh,Central,Tier 1
+C00686,Tamil Nadu,South,Tier 2
+C00687,Maharashtra,West,Tier 1
+C00688,Chhattisgarh,Central,Tier 3
+C00689,Punjab,North,Tier 3
+C00690,West Bengal,East,Tier 1
+C00691,Maharashtra,West,Tier 2
+C00692,Telangana,South,Tier 1
+C00693,Karnataka,South,Tier 3
+C00694,Maharashtra,West,Tier 1
+C00695,Uttar Pradesh,North,Tier 3
+C00696,Karnataka,South,Tier 1
+C00697,Tamil Nadu,South,Tier 2
+C00698,Uttar Pradesh,North,Tier 3
+C00699,Maharashtra,West,Tier 1
+C00700,Telangana,South,Tier 1
+C00701,West Bengal,East,Tier 2
+C00702,Maharashtra,West,Tier 2
+C00703,Gujarat,West,Tier 1
+C00704,Karnataka,South,Tier 1
+C00705,Punjab,North,Tier 2
+C00706,Madhya Pradesh,Central,Tier 2
+C00707,Tamil Nadu,South,Tier 1
+C00708,Kerala,South,Tier 1
+C00709,Delhi,North,Tier 1
+C00710,Maharashtra,West,Tier 2
+C00711,Telangana,South,Tier 3
+C00712,Uttar Pradesh,North,Tier 3
+C00713,Uttar Pradesh,North,Tier 2
+C00714,Tamil Nadu,South,Tier 1
+C00715,Tamil Nadu,South,Tier 3
+C00716,Bihar,East,Tier 3
+C00717,Karnataka,South,Tier 1
+C00718,Uttar Pradesh,North,Tier 2
+C00719,Kerala,South,Tier 3
+C00720,Tamil Nadu,South,Tier 1
+C00721,Uttar Pradesh,North,Tier 1
+C00722,Karnataka,South,Tier 2
+C00723,Bihar,East,Tier 3
+C00724,Maharashtra,West,Tier 2
+C00725,Maharashtra,West,Tier 1
+C00726,Tamil Nadu,South,Tier 1
+C00727,Bihar,East,Tier 3
+C00728,Karnataka,South,Tier 1
+C00729,Maharashtra,West,Tier 3
+C00730,Tamil Nadu,South,Tier 3
+C00731,Maharashtra,West,Tier 3
+C00732,Maharashtra,West,Tier 1
+C00733,Maharashtra,West,Tier 2
+C00734,Maharashtra,West,Tier 3
+C00735,Maharashtra,West,Tier 1
+C00736,West Bengal,East,Tier 1
+C00737,Gujarat,West,Tier 2
+C00738,West Bengal,East,Tier 3
+C00739,Delhi,North,Tier 1
+C00740,Karnataka,South,Tier 1
+C00741,Tamil Nadu,South,Tier 2
+C00742,Gujarat,West,Tier 2
+C00743,Tamil Nadu,South,Tier 1
+C00744,Odisha,East,Tier 2
+C00745,Assam,Northeast,Tier 3
+C00746,Madhya Pradesh,Central,Tier 2
+C00747,Delhi,North,Tier 1
+C00748,Delhi,North,Tier 1
+C00749,Jharkhand,East,Tier 3
+C00750,Delhi,North,Tier 1
+C00751,Telangana,South,Tier 1
+C00752,Bihar,East,Tier 2
+C00753,Delhi,North,Tier 1
+C00754,Gujarat,West,Tier 2
+C00755,Tamil Nadu,South,Tier 1
+C00756,Madhya Pradesh,Central,Tier 2
+C00757,Chhattisgarh,Central,Tier 3
+C00758,Maharashtra,West,Tier 1
+C00759,Gujarat,West,Tier 1
+C00760,Maharashtra,West,Tier 1
+C00761,Madhya Pradesh,Central,Tier 2
+C00762,Telangana,South,Tier 3
+C00763,Gujarat,West,Tier 2
+C00764,Assam,Northeast,Tier 2
+C00765,Chhattisgarh,Central,Tier 2
+C00766,Jharkhand,East,Tier 2
+C00767,Bihar,East,Tier 3
+C00768,Maharashtra,West,Tier 2
+C00769,Uttar Pradesh,North,Tier 3
+C00770,West Bengal,East,Tier 1
+C00771,Assam,Northeast,Tier 3
+C00772,Telangana,South,Tier 1
+C00773,Kerala,South,Tier 2
+C00774,Telangana,South,Tier 1
+C00775,Assam,Northeast,Tier 2
+C00776,Assam,Northeast,Tier 3
+C00777,Karnataka,South,Tier 1
+C00778,Punjab,North,Tier 2
+C00779,Tamil Nadu,South,Tier 1
+C00780,Uttar Pradesh,North,Tier 2
+C00781,Karnataka,South,Tier 1
+C00782,Maharashtra,West,Tier 2
+C00783,Madhya Pradesh,Central,Tier 2
+C00784,Assam,Northeast,Tier 3
+C00785,Jharkhand,East,Tier 1
+C00786,Assam,Northeast,Tier 3
+C00787,Jharkhand,East,Tier 2
+C00788,Karnataka,South,Tier 2
+C00789,Uttar Pradesh,North,Tier 1
+C00790,Karnataka,South,Tier 3
+C00791,Uttar Pradesh,North,Tier 1
+C00792,Maharashtra,West,Tier 1
+C00793,Uttar Pradesh,North,Tier 2
+C00794,Telangana,South,Tier 2
+C00795,Uttar Pradesh,North,Tier 2
+C00796,Maharashtra,West,Tier 1
+C00797,Bihar,East,Tier 2
+C00798,Telangana,South,Tier 1
+C00799,Gujarat,West,Tier 2
+C00800,Madhya Pradesh,Central,Tier 3
+C00801,Bihar,East,Tier 3
+C00802,Gujarat,West,Tier 1
+C00803,Maharashtra,West,Tier 1
+C00804,Gujarat,West,Tier 1
+C00805,Bihar,East,Tier 3
+C00806,Maharashtra,West,Tier 1
+C00807,Karnataka,South,Tier 2
+C00808,Delhi,North,Tier 1
+C00809,Maharashtra,West,Tier 1
+C00810,Delhi,North,Tier 1
+C00811,Maharashtra,West,Tier 1
+C00812,Tamil Nadu,South,Tier 3
+C00813,Punjab,North,Tier 3
+C00814,Delhi,North,Tier 2
+C00815,Karnataka,South,Tier 1
+C00816,Gujarat,West,Tier 1
+C00817,Karnataka,South,Tier 3
+C00818,Telangana,South,Tier 1
+C00819,Jharkhand,East,Tier 3
+C00820,Maharashtra,West,Tier 1
+C00821,Tamil Nadu,South,Tier 1
+C00822,Odisha,East,Tier 2
+C00823,Tamil Nadu,South,Tier 2
+C00824,Karnataka,South,Tier 1
+C00825,Delhi,North,Tier 1
+C00826,West Bengal,East,Tier 1
+C00827,West Bengal,East,Tier 2
+C00828,Maharashtra,West,Tier 3
+C00829,Jharkhand,East,Tier 2
+C00830,Tamil Nadu,South,Tier 2
+C00831,Assam,Northeast,Tier 2
+C00832,Chhattisgarh,Central,Tier 2
+C00833,Tamil Nadu,South,Tier 1
+C00834,Maharashtra,West,Tier 1
+C00835,Chhattisgarh,Central,Tier 1
+C00836,West Bengal,East,Tier 1
+C00837,Odisha,East,Tier 3
+C00838,Maharashtra,West,Tier 1
+C00839,West Bengal,East,Tier 2
+C00840,Jharkhand,East,Tier 3
+C00841,Kerala,South,Tier 1
+C00842,Telangana,South,Tier 1
+C00843,Odisha,East,Tier 3
+C00844,Karnataka,South,Tier 3
+C00845,Karnataka,South,Tier 1
+C00846,Tamil Nadu,South,Tier 1
+C00847,Maharashtra,West,Tier 1
+C00848,Gujarat,West,Tier 1
+C00849,Delhi,North,Tier 1
+C00850,Madhya Pradesh,Central,Tier 2
+C00851,Delhi,North,Tier 1
+C00852,Kerala,South,Tier 2
+C00853,Assam,Northeast,Tier 3
+C00854,Karnataka,South,Tier 1
+C00855,Telangana,South,Tier 1
+C00856,Uttar Pradesh,North,Tier 2
+C00857,Karnataka,South,Tier 3
+C00858,Maharashtra,West,Tier 3
+C00859,Tamil Nadu,South,Tier 1
+C00860,Maharashtra,West,Tier 2
+C00861,Delhi,North,Tier 1
+C00862,Delhi,North,Tier 1
+C00863,Telangana,South,Tier 2
+C00864,Bihar,East,Tier 1
+C00865,Delhi,North,Tier 1
+C00866,Delhi,North,Tier 1
+C00867,Kerala,South,Tier 3
+C00868,Karnataka,South,Tier 3
+C00869,Gujarat,West,Tier 1
+C00870,Kerala,South,Tier 3
+C00871,Gujarat,West,Tier 2
+C00872,Uttar Pradesh,North,Tier 2
+C00873,Punjab,North,Tier 3
+C00874,Odisha,East,Tier 2
+C00875,Punjab,North,Tier 2
+C00876,Gujarat,West,Tier 1
+C00877,Karnataka,South,Tier 1
+C00878,Karnataka,South,Tier 2
+C00879,Tamil Nadu,South,Tier 3
+C00880,Telangana,South,Tier 1
+C00881,Maharashtra,West,Tier 2
+C00882,Kerala,South,Tier 2
+C00883,Tamil Nadu,South,Tier 1
+C00884,Delhi,North,Tier 1
+C00885,Uttar Pradesh,North,Tier 1
+C00886,Bihar,East,Tier 3
+C00887,West Bengal,East,Tier 3
+C00888,Maharashtra,West,Tier 1
+C00889,Delhi,North,Tier 1
+C00890,Delhi,North,Tier 1
+C00891,Uttar Pradesh,North,Tier 3
+C00892,Meghalaya,Northeast,Tier 3
+C00893,Uttar Pradesh,North,Tier 1
+C00894,Jharkhand,East,Tier 3
+C00895,Jharkhand,East,Tier 3
+C00896,Gujarat,West,Tier 1
+C00897,Tamil Nadu,South,Tier 3
+C00898,Maharashtra,West,Tier 1
+C00899,Kerala,South,Tier 3
+C00900,Karnataka,South,Tier 1
+C00901,Maharashtra,West,Tier 2
+C00902,Maharashtra,West,Tier 2
+C00903,Tamil Nadu,South,Tier 2
+C00904,Chhattisgarh,Central,Tier 3
+C00905,Delhi,North,Tier 1
+C00906,Uttar Pradesh,North,Tier 3
+C00907,Madhya Pradesh,Central,Tier 2
+C00908,Karnataka,South,Tier 1
+C00909,Assam,Northeast,Tier 2
+C00910,Bihar,East,Tier 2
+C00911,Maharashtra,West,Tier 2
+C00912,Delhi,North,Tier 1
+C00913,Karnataka,South,Tier 2
+C00914,West Bengal,East,Tier 1
+C00915,Madhya Pradesh,Central,Tier 3
+C00916,Odisha,East,Tier 2
+C00917,Uttar Pradesh,North,Tier 3
+C00918,Gujarat,West,Tier 2
+C00919,Jharkhand,East,Tier 3
+C00920,Jharkhand,East,Tier 1
+C00921,West Bengal,East,Tier 1
+C00922,West Bengal,East,Tier 3
+C00923,Maharashtra,West,Tier 1
+C00924,Karnataka,South,Tier 1
+C00925,Kerala,South,Tier 2
+C00926,Punjab,North,Tier 2
+C00927,Bihar,East,Tier 3
+C00928,Kerala,South,Tier 3
+C00929,Uttar Pradesh,North,Tier 3
+C00930,Gujarat,West,Tier 3
+C00931,Delhi,North,Tier 1
+C00932,Gujarat,West,Tier 2
+C00933,Tamil Nadu,South,Tier 2
+C00934,Tamil Nadu,South,Tier 1
+C00935,Karnataka,South,Tier 1
+C00936,Karnataka,South,Tier 1
+C00937,Assam,Northeast,Tier 3
+C00938,Karnataka,South,Tier 2
+C00939,Uttar Pradesh,North,Tier 3
+C00940,Gujarat,West,Tier 2
+C00941,Kerala,South,Tier 3
+C00942,West Bengal,East,Tier 1
+C00943,Bihar,East,Tier 3
+C00944,Gujarat,West,Tier 3
+C00945,West Bengal,East,Tier 1
+C00946,Karnataka,South,Tier 1
+C00947,Maharashtra,West,Tier 2
+C00948,Bihar,East,Tier 3
+C00949,Telangana,South,Tier 1
+C00950,Delhi,North,Tier 1
+C00951,Delhi,North,Tier 2
+C00952,Karnataka,South,Tier 2
+C00953,Karnataka,South,Tier 2
+C00954,Madhya Pradesh,Central,Tier 3
+C00955,Telangana,South,Tier 3
+C00956,Bihar,East,Tier 3
+C00957,Karnataka,South,Tier 3
+C00958,West Bengal,East,Tier 2
+C00959,Kerala,South,Tier 2
+C00960,Telangana,South,Tier 1
+C00961,Maharashtra,West,Tier 1
+C00962,Chhattisgarh,Central,Tier 2
+C00963,Kerala,South,Tier 2
+C00964,Maharashtra,West,Tier 2
+C00965,Telangana,South,Tier 2
+C00966,Uttar Pradesh,North,Tier 2
+C00967,Telangana,South,Tier 1
+C00968,Bihar,East,Tier 3
+C00969,Delhi,North,Tier 2
+C00970,Uttar Pradesh,North,Tier 2
+C00971,Telangana,South,Tier 1
+C00972,Uttar Pradesh,North,Tier 2
+C00973,Punjab,North,Tier 1
+C00974,Assam,Northeast,Tier 3
+C00975,Assam,Northeast,Tier 2
+C00976,Tamil Nadu,South,Tier 2
+C00977,Meghalaya,Northeast,Tier 2
+C00978,Kerala,South,Tier 2
+C00979,Tamil Nadu,South,Tier 1
+C00980,Uttar Pradesh,North,Tier 2
+C00981,Delhi,North,Tier 1
+C00982,Telangana,South,Tier 1
+C00983,Uttar Pradesh,North,Tier 2
+C00984,Tamil Nadu,South,Tier 2
+C00985,Bihar,East,Tier 3
+C00986,Meghalaya,Northeast,Tier 3
+C00987,Tamil Nadu,South,Tier 1
+C00988,Maharashtra,West,Tier 1
+C00989,Uttar Pradesh,North,Tier 3
+C00990,Maharashtra,West,Tier 1
+C00991,West Bengal,East,Tier 3
+C00992,Maharashtra,West,Tier 2
+C00993,Maharashtra,West,Tier 1
+C00994,Maharashtra,West,Tier 2
+C00995,Odisha,East,Tier 3
+C00996,Uttar Pradesh,North,Tier 2
+C00997,Karnataka,South,Tier 1
+C00998,Karnataka,South,Tier 2
+C00999,Maharashtra,West,Tier 1
+C01000,Gujarat,West,Tier 2
+C01001,Madhya Pradesh,Central,Tier 1
+C01002,Karnataka,South,Tier 1
+C01003,Assam,Northeast,Tier 2
+C01004,Uttar Pradesh,North,Tier 2
+C01005,Gujarat,West,Tier 1
+C01006,Gujarat,West,Tier 1
+C01007,Maharashtra,West,Tier 1
+C01008,Chhattisgarh,Central,Tier 1
+C01009,Uttar Pradesh,North,Tier 3
+C01010,Meghalaya,Northeast,Tier 3
+C01011,Karnataka,South,Tier 3
+C01012,Gujarat,West,Tier 1
+C01013,Uttar Pradesh,North,Tier 3
+C01014,Gujarat,West,Tier 2
+C01015,Telangana,South,Tier 2
+C01016,Chhattisgarh,Central,Tier 3
+C01017,West Bengal,East,Tier 3
+C01018,Jharkhand,East,Tier 2
+C01019,Karnataka,South,Tier 1
+C01020,West Bengal,East,Tier 1
+C01021,Delhi,North,Tier 1
+C01022,Karnataka,South,Tier 1
+C01023,Maharashtra,West,Tier 1
+C01024,Delhi,North,Tier 1
+C01025,West Bengal,East,Tier 3
+C01026,Kerala,South,Tier 1
+C01027,Telangana,South,Tier 2
+C01028,West Bengal,East,Tier 2
+C01029,Tamil Nadu,South,Tier 1
+C01030,Maharashtra,West,Tier 1
+C01031,Kerala,South,Tier 2
+C01032,Delhi,North,Tier 1
+C01033,Uttar Pradesh,North,Tier 1
+C01034,Tamil Nadu,South,Tier 1
+C01035,Uttar Pradesh,North,Tier 3
+C01036,Jharkhand,East,Tier 3
+C01037,Punjab,North,Tier 2
+C01038,Bihar,East,Tier 3
+C01039,Uttar Pradesh,North,Tier 1
+C01040,Karnataka,South,Tier 1
+C01041,Punjab,North,Tier 2
+C01042,Uttar Pradesh,North,Tier 2
+C01043,Tamil Nadu,South,Tier 1
+C01044,Karnataka,South,Tier 1
+C01045,Karnataka,South,Tier 1
+C01046,West Bengal,East,Tier 1
+C01047,West Bengal,East,Tier 2
+C01048,Maharashtra,West,Tier 1
+C01049,Delhi,North,Tier 1
+C01050,West Bengal,East,Tier 3
+C01051,West Bengal,East,Tier 1
+C01052,Maharashtra,West,Tier 2
+C01053,Chhattisgarh,Central,Tier 3
+C01054,Uttar Pradesh,North,Tier 1
+C01055,Maharashtra,West,Tier 2
+C01056,Maharashtra,West,Tier 2
+C01057,Maharashtra,West,Tier 1
+C01058,Delhi,North,Tier 1
+C01059,West Bengal,East,Tier 3
+C01060,Uttar Pradesh,North,Tier 2
+C01061,Maharashtra,West,Tier 1
+C01062,Odisha,East,Tier 2
+C01063,Telangana,South,Tier 1
+C01064,Kerala,South,Tier 2
+C01065,Telangana,South,Tier 1
+C01066,Uttar Pradesh,North,Tier 3
+C01067,Uttar Pradesh,North,Tier 1
+C01068,Bihar,East,Tier 3
+C01069,Uttar Pradesh,North,Tier 3
+C01070,Madhya Pradesh,Central,Tier 3
+C01071,Maharashtra,West,Tier 1
+C01072,Uttar Pradesh,North,Tier 3
+C01073,West Bengal,East,Tier 1
+C01074,West Bengal,East,Tier 3
+C01075,Maharashtra,West,Tier 1
+C01076,Uttar Pradesh,North,Tier 2
+C01077,Karnataka,South,Tier 1
+C01078,Delhi,North,Tier 1
+C01079,Uttar Pradesh,North,Tier 2
+C01080,Delhi,North,Tier 1
+C01081,Karnataka,South,Tier 2
+C01082,Telangana,South,Tier 2
+C01083,Maharashtra,West,Tier 1
+C01084,Maharashtra,West,Tier 2
+C01085,Gujarat,West,Tier 2
+C01086,Odisha,East,Tier 2
+C01087,Maharashtra,West,Tier 3
+C01088,Uttar Pradesh,North,Tier 3
+C01089,Gujarat,West,Tier 2
+C01090,Jharkhand,East,Tier 3
+C01091,Maharashtra,West,Tier 1
+C01092,Delhi,North,Tier 1
+C01093,West Bengal,East,Tier 2
+C01094,Gujarat,West,Tier 2
+C01095,West Bengal,East,Tier 2
+C01096,Bihar,East,Tier 3
+C01097,West Bengal,East,Tier 1
+C01098,Bihar,East,Tier 1
+C01099,Karnataka,South,Tier 3
+C01100,Maharashtra,West,Tier 1
+C01101,Kerala,South,Tier 1
+C01102,Maharashtra,West,Tier 2
+C01103,Madhya Pradesh,Central,Tier 3
+C01104,Maharashtra,West,Tier 2
+C01105,Madhya Pradesh,Central,Tier 3
+C01106,Maharashtra,West,Tier 1
+C01107,West Bengal,East,Tier 3
+C01108,Jharkhand,East,Tier 2
+C01109,Uttar Pradesh,North,Tier 3
+C01110,Delhi,North,Tier 1
+C01111,Karnataka,South,Tier 2
+C01112,Delhi,North,Tier 1
+C01113,Telangana,South,Tier 1
+C01114,Meghalaya,Northeast,Tier 3
+C01115,Chhattisgarh,Central,Tier 3
+C01116,Karnataka,South,Tier 1
+C01117,Telangana,South,Tier 1
+C01118,Tamil Nadu,South,Tier 2
+C01119,Telangana,South,Tier 1
+C01120,Uttar Pradesh,North,Tier 2
+C01121,Delhi,North,Tier 1
+C01122,Tamil Nadu,South,Tier 1
+C01123,Kerala,South,Tier 3
+C01124,Bihar,East,Tier 3
+C01125,Karnataka,South,Tier 2
+C01126,West Bengal,East,Tier 3
+C01127,Uttar Pradesh,North,Tier 2
+C01128,Madhya Pradesh,Central,Tier 2
+C01129,Odisha,East,Tier 2
+C01130,Kerala,South,Tier 2
+C01131,Uttar Pradesh,North,Tier 3
+C01132,Chhattisgarh,Central,Tier 2
+C01133,Telangana,South,Tier 1
+C01134,Gujarat,West,Tier 2
+C01135,Uttar Pradesh,North,Tier 2
+C01136,West Bengal,East,Tier 1
+C01137,Uttar Pradesh,North,Tier 2
+C01138,Uttar Pradesh,North,Tier 2
+C01139,Tamil Nadu,South,Tier 2
+C01140,Telangana,South,Tier 1
+C01141,Bihar,East,Tier 3
+C01142,Tamil Nadu,South,Tier 1
+C01143,Delhi,North,Tier 1
+C01144,Tamil Nadu,South,Tier 1
+C01145,Uttar Pradesh,North,Tier 3
+C01146,Tamil Nadu,South,Tier 2
+C01147,Maharashtra,West,Tier 1
+C01148,Tamil Nadu,South,Tier 2
+C01149,Tamil Nadu,South,Tier 2
+C01150,Karnataka,South,Tier 1
+C01151,Maharashtra,West,Tier 1
+C01152,Tamil Nadu,South,Tier 2
+C01153,Delhi,North,Tier 1
+C01154,Uttar Pradesh,North,Tier 3
+C01155,Delhi,North,Tier 1
+C01156,Maharashtra,West,Tier 2
+C01157,Kerala,South,Tier 1
+C01158,Karnataka,South,Tier 1
+C01159,Maharashtra,West,Tier 1
+C01160,Tamil Nadu,South,Tier 1
+C01161,Uttar Pradesh,North,Tier 2
+C01162,Tamil Nadu,South,Tier 1
+C01163,Jharkhand,East,Tier 2
+C01164,Maharashtra,West,Tier 1
+C01165,Bihar,East,Tier 3
+C01166,Odisha,East,Tier 3
+C01167,Madhya Pradesh,Central,Tier 3
+C01168,Kerala,South,Tier 1
+C01169,Tamil Nadu,South,Tier 1
+C01170,West Bengal,East,Tier 1
+C01171,Maharashtra,West,Tier 2
+C01172,Gujarat,West,Tier 1
+C01173,Kerala,South,Tier 2
+C01174,Tamil Nadu,South,Tier 1
+C01175,Maharashtra,West,Tier 1
+C01176,Karnataka,South,Tier 1
+C01177,Kerala,South,Tier 2
+C01178,Jharkhand,East,Tier 2
+C01179,West Bengal,East,Tier 3
+C01180,Gujarat,West,Tier 2
+C01181,Uttar Pradesh,North,Tier 1
+C01182,Tamil Nadu,South,Tier 2
+C01183,Tamil Nadu,South,Tier 2
+C01184,Telangana,South,Tier 2
+C01185,Uttar Pradesh,North,Tier 1
+C01186,Odisha,East,Tier 3
+C01187,Maharashtra,West,Tier 1
+C01188,Kerala,South,Tier 1
+C01189,Karnataka,South,Tier 1
+C01190,West Bengal,East,Tier 2
+C01191,Punjab,North,Tier 3
+C01192,Uttar Pradesh,North,Tier 1
+C01193,Gujarat,West,Tier 3
+C01194,Maharashtra,West,Tier 1
+C01195,Maharashtra,West,Tier 1
+C01196,Maharashtra,West,Tier 1
+C01197,Tamil Nadu,South,Tier 1
+C01198,Uttar Pradesh,North,Tier 1
+C01199,Karnataka,South,Tier 3
+C01200,Delhi,North,Tier 1
+C01201,Madhya Pradesh,Central,Tier 3
+C01202,Bihar,East,Tier 3
+C01203,Maharashtra,West,Tier 2
+C01204,Delhi,North,Tier 1
+C01205,Karnataka,South,Tier 1
+C01206,Uttar Pradesh,North,Tier 2
+C01207,Karnataka,South,Tier 2
+C01208,Kerala,South,Tier 2
+C01209,Assam,Northeast,Tier 1
+C01210,Tamil Nadu,South,Tier 1
+C01211,Maharashtra,West,Tier 2
+C01212,Uttar Pradesh,North,Tier 3
+C01213,Uttar Pradesh,North,Tier 1
+C01214,Kerala,South,Tier 3
+C01215,Gujarat,West,Tier 2
+C01216,Maharashtra,West,Tier 2
+C01217,Tamil Nadu,South,Tier 2
+C01218,Uttar Pradesh,North,Tier 3
+C01219,Telangana,South,Tier 2
+C01220,Bihar,East,Tier 2
+C01221,Punjab,North,Tier 2
+C01222,Odisha,East,Tier 3
+C01223,Chhattisgarh,Central,Tier 2
+C01224,Tamil Nadu,South,Tier 1
+C01225,Telangana,South,Tier 1
+C01226,Tamil Nadu,South,Tier 2
+C01227,Maharashtra,West,Tier 3
+C01228,Odisha,East,Tier 1
+C01229,Tamil Nadu,South,Tier 2
+C01230,Delhi,North,Tier 1
+C01231,Tamil Nadu,South,Tier 1
+C01232,Madhya Pradesh,Central,Tier 3
+C01233,Tamil Nadu,South,Tier 1
+C01234,Tamil Nadu,South,Tier 1
+C01235,West Bengal,East,Tier 2
+C01236,Maharashtra,West,Tier 1
+C01237,Meghalaya,Northeast,Tier 3
+C01238,West Bengal,East,Tier 2
+C01239,Madhya Pradesh,Central,Tier 3
+C01240,Telangana,South,Tier 2
+C01241,Bihar,East,Tier 3
+C01242,Telangana,South,Tier 1
+C01243,Chhattisgarh,Central,Tier 2
+C01244,Tamil Nadu,South,Tier 2
+C01245,Uttar Pradesh,North,Tier 3
+C01246,West Bengal,East,Tier 1
+C01247,Jharkhand,East,Tier 3
+C01248,Karnataka,South,Tier 1
+C01249,Bihar,East,Tier 1
+C01250,West Bengal,East,Tier 3
+C01251,Bihar,East,Tier 3
+C01252,Telangana,South,Tier 3
+C01253,Karnataka,South,Tier 1
+C01254,Madhya Pradesh,Central,Tier 3
+C01255,Bihar,East,Tier 3
+C01256,Chhattisgarh,Central,Tier 3
+C01257,Tamil Nadu,South,Tier 2
+C01258,Uttar Pradesh,North,Tier 2
+C01259,Tamil Nadu,South,Tier 1
+C01260,Telangana,South,Tier 1
+C01261,Gujarat,West,Tier 2
+C01262,Karnataka,South,Tier 3
+C01263,Maharashtra,West,Tier 2
+C01264,Odisha,East,Tier 2
+C01265,Madhya Pradesh,Central,Tier 2
+C01266,Karnataka,South,Tier 1
+C01267,Bihar,East,Tier 3
+C01268,Odisha,East,Tier 2
+C01269,Maharashtra,West,Tier 3
+C01270,Delhi,North,Tier 1
+C01271,Karnataka,South,Tier 1
+C01272,Delhi,North,Tier 1
+C01273,Tamil Nadu,South,Tier 2
+C01274,Assam,Northeast,Tier 3
+C01275,Maharashtra,West,Tier 1
+C01276,Delhi,North,Tier 1
+C01277,Karnataka,South,Tier 3
+C01278,Gujarat,West,Tier 2
+C01279,Tamil Nadu,South,Tier 1
+C01280,Madhya Pradesh,Central,Tier 3
+C01281,Bihar,East,Tier 2
+C01282,Telangana,South,Tier 1
+C01283,Assam,Northeast,Tier 2
+C01284,Uttar Pradesh,North,Tier 3
+C01285,Telangana,South,Tier 1
+C01286,Uttar Pradesh,North,Tier 1
+C01287,Karnataka,South,Tier 3
+C01288,Bihar,East,Tier 2
+C01289,Uttar Pradesh,North,Tier 2
+C01290,Karnataka,South,Tier 1
+C01291,Jharkhand,East,Tier 2
+C01292,Kerala,South,Tier 1
+C01293,Uttar Pradesh,North,Tier 3
+C01294,Gujarat,West,Tier 2
+C01295,Delhi,North,Tier 1
+C01296,West Bengal,East,Tier 2
+C01297,West Bengal,East,Tier 2
+C01298,Uttar Pradesh,North,Tier 3
+C01299,Uttar Pradesh,North,Tier 2
+C01300,Uttar Pradesh,North,Tier 3
+C01301,Karnataka,South,Tier 1
+C01302,Telangana,South,Tier 1
+C01303,Kerala,South,Tier 3
+C01304,Assam,Northeast,Tier 3
+C01305,Uttar Pradesh,North,Tier 2
+C01306,Madhya Pradesh,Central,Tier 3
+C01307,Maharashtra,West,Tier 1
+C01308,Uttar Pradesh,North,Tier 1
+C01309,Tamil Nadu,South,Tier 1
+C01310,Maharashtra,West,Tier 1
+C01311,Punjab,North,Tier 1
+C01312,Karnataka,South,Tier 2
+C01313,Uttar Pradesh,North,Tier 2
+C01314,Telangana,South,Tier 1
+C01315,Karnataka,South,Tier 1
+C01316,Karnataka,South,Tier 2
+C01317,Karnataka,South,Tier 1
+C01318,Delhi,North,Tier 1
+C01319,Maharashtra,West,Tier 2
+C01320,Delhi,North,Tier 1
+C01321,Uttar Pradesh,North,Tier 1
+C01322,Kerala,South,Tier 2
+C01323,West Bengal,East,Tier 1
+C01324,Gujarat,West,Tier 3
+C01325,Maharashtra,West,Tier 2
+C01326,Madhya Pradesh,Central,Tier 1
+C01327,West Bengal,East,Tier 2
+C01328,Uttar Pradesh,North,Tier 1
+C01329,Maharashtra,West,Tier 1
+C01330,Uttar Pradesh,North,Tier 3
+C01331,Punjab,North,Tier 3
+C01332,Bihar,East,Tier 2
+C01333,Assam,Northeast,Tier 2
+C01334,Uttar Pradesh,North,Tier 3
+C01335,West Bengal,East,Tier 2
+C01336,Karnataka,South,Tier 1
+C01337,Punjab,North,Tier 2
+C01338,Maharashtra,West,Tier 3
+C01339,Bihar,East,Tier 3
+C01340,Madhya Pradesh,Central,Tier 2
+C01341,West Bengal,East,Tier 1
+C01342,Punjab,North,Tier 3
+C01343,Maharashtra,West,Tier 2
+C01344,Telangana,South,Tier 1
+C01345,Uttar Pradesh,North,Tier 3
+C01346,Bihar,East,Tier 3
+C01347,Telangana,South,Tier 1
+C01348,Assam,Northeast,Tier 3
+C01349,West Bengal,East,Tier 2
+C01350,West Bengal,East,Tier 2
+C01351,West Bengal,East,Tier 2
+C01352,Maharashtra,West,Tier 1
+C01353,Delhi,North,Tier 1
+C01354,Karnataka,South,Tier 2
+C01355,Tamil Nadu,South,Tier 3
+C01356,West Bengal,East,Tier 3
+C01357,Punjab,North,Tier 3
+C01358,Maharashtra,West,Tier 1
+C01359,Gujarat,West,Tier 2
+C01360,Bihar,East,Tier 3
+C01361,Karnataka,South,Tier 3
+C01362,Jharkhand,East,Tier 1
+C01363,Gujarat,West,Tier 1
+C01364,Telangana,South,Tier 1
+C01365,Maharashtra,West,Tier 2
+C01366,Karnataka,South,Tier 3
+C01367,Delhi,North,Tier 1
+C01368,Bihar,East,Tier 2
+C01369,Uttar Pradesh,North,Tier 1
+C01370,Madhya Pradesh,Central,Tier 2
+C01371,Karnataka,South,Tier 2
+C01372,Maharashtra,West,Tier 1
+C01373,Gujarat,West,Tier 1
+C01374,Karnataka,South,Tier 1
+C01375,Delhi,North,Tier 1
+C01376,Odisha,East,Tier 3
+C01377,Karnataka,South,Tier 1
+C01378,Karnataka,South,Tier 1
+C01379,Gujarat,West,Tier 1
+C01380,West Bengal,East,Tier 2
+C01381,Uttar Pradesh,North,Tier 2
+C01382,Assam,Northeast,Tier 3
+C01383,Odisha,East,Tier 2
+C01384,Uttar Pradesh,North,Tier 2
+C01385,Tamil Nadu,South,Tier 2
+C01386,Delhi,North,Tier 1
+C01387,Karnataka,South,Tier 1
+C01388,West Bengal,East,Tier 1
+C01389,Uttar Pradesh,North,Tier 3
+C01390,West Bengal,East,Tier 1
+C01391,West Bengal,East,Tier 2
+C01392,West Bengal,East,Tier 2
+C01393,Karnataka,South,Tier 2
+C01394,Gujarat,West,Tier 3
+C01395,Gujarat,West,Tier 2
+C01396,Jharkhand,East,Tier 3
+C01397,Kerala,South,Tier 3
+C01398,Karnataka,South,Tier 1
+C01399,Karnataka,South,Tier 1
+C01400,Jharkhand,East,Tier 2
+C01401,Odisha,East,Tier 2
+C01402,Gujarat,West,Tier 1
+C01403,Odisha,East,Tier 2
+C01404,Delhi,North,Tier 1
+C01405,Maharashtra,West,Tier 1
+C01406,Telangana,South,Tier 3
+C01407,Gujarat,West,Tier 3
+C01408,Jharkhand,East,Tier 3
+C01409,Madhya Pradesh,Central,Tier 1
+C01410,Kerala,South,Tier 1
+C01411,Gujarat,West,Tier 1
+C01412,Uttar Pradesh,North,Tier 1
+C01413,Tamil Nadu,South,Tier 2
+C01414,Maharashtra,West,Tier 1
+C01415,Tamil Nadu,South,Tier 1
+C01416,Odisha,East,Tier 2
+C01417,Delhi,North,Tier 1
+C01418,Uttar Pradesh,North,Tier 2
+C01419,Bihar,East,Tier 3
+C01420,Maharashtra,West,Tier 3
+C01421,Chhattisgarh,Central,Tier 3
+C01422,Madhya Pradesh,Central,Tier 3
+C01423,Chhattisgarh,Central,Tier 3
+C01424,Karnataka,South,Tier 1
+C01425,Uttar Pradesh,North,Tier 3
+C01426,Madhya Pradesh,Central,Tier 3
+C01427,Maharashtra,West,Tier 1
+C01428,Madhya Pradesh,Central,Tier 3
+C01429,Telangana,South,Tier 2
+C01430,West Bengal,East,Tier 2
+C01431,Delhi,North,Tier 1
+C01432,Maharashtra,West,Tier 3
+C01433,Karnataka,South,Tier 2
+C01434,Meghalaya,Northeast,Tier 3
+C01435,Punjab,North,Tier 3
+C01436,Maharashtra,West,Tier 1
+C01437,Uttar Pradesh,North,Tier 2
+C01438,Uttar Pradesh,North,Tier 3
+C01439,Bihar,East,Tier 3
+C01440,West Bengal,East,Tier 1
+C01441,Madhya Pradesh,Central,Tier 3
+C01442,Jharkhand,East,Tier 3
+C01443,Uttar Pradesh,North,Tier 3
+C01444,Kerala,South,Tier 2
+C01445,Maharashtra,West,Tier 2
+C01446,Uttar Pradesh,North,Tier 3
+C01447,Tamil Nadu,South,Tier 2
+C01448,Karnataka,South,Tier 1
+C01449,Bihar,East,Tier 2
+C01450,Uttar Pradesh,North,Tier 3
+C01451,Jharkhand,East,Tier 2
+C01452,Punjab,North,Tier 2
+C01453,Karnataka,South,Tier 2
+C01454,Maharashtra,West,Tier 1
+C01455,Telangana,South,Tier 1
+C01456,Karnataka,South,Tier 3
+C01457,Gujarat,West,Tier 2
+C01458,Bihar,East,Tier 3
+C01459,Odisha,East,Tier 3
+C01460,Delhi,North,Tier 1
+C01461,Kerala,South,Tier 2
+C01462,Madhya Pradesh,Central,Tier 1
+C01463,Uttar Pradesh,North,Tier 1
+C01464,Maharashtra,West,Tier 2
+C01465,Chhattisgarh,Central,Tier 2
+C01466,Uttar Pradesh,North,Tier 1
+C01467,Bihar,East,Tier 1
+C01468,Tamil Nadu,South,Tier 1
+C01469,Delhi,North,Tier 1
+C01470,Maharashtra,West,Tier 1
+C01471,Maharashtra,West,Tier 2
+C01472,Madhya Pradesh,Central,Tier 1
+C01473,Punjab,North,Tier 3
+C01474,Tamil Nadu,South,Tier 1
+C01475,Gujarat,West,Tier 3
+C01476,Gujarat,West,Tier 1
+C01477,Maharashtra,West,Tier 1
+C01478,Karnataka,South,Tier 3
+C01479,Delhi,North,Tier 1
+C01480,Telangana,South,Tier 1
+C01481,Uttar Pradesh,North,Tier 2
+C01482,Punjab,North,Tier 1
+C01483,Madhya Pradesh,Central,Tier 3
+C01484,Delhi,North,Tier 1
+C01485,Punjab,North,Tier 2
+C01486,Madhya Pradesh,Central,Tier 3
+C01487,Punjab,North,Tier 3
+C01488,Karnataka,South,Tier 1
+C01489,Uttar Pradesh,North,Tier 1
+C01490,Telangana,South,Tier 3
+C01491,Gujarat,West,Tier 1
+C01492,West Bengal,East,Tier 1
+C01493,West Bengal,East,Tier 1
+C01494,Tamil Nadu,South,Tier 3
+C01495,Madhya Pradesh,Central,Tier 3
+C01496,Meghalaya,Northeast,Tier 3
+C01497,Maharashtra,West,Tier 2
+C01498,Chhattisgarh,Central,Tier 3
+C01499,Odisha,East,Tier 2
+C01500,Karnataka,South,Tier 1
+C01501,Tamil Nadu,South,Tier 2
+C01502,Odisha,East,Tier 2
+C01503,Kerala,South,Tier 2
+C01504,Karnataka,South,Tier 1
+C01505,Uttar Pradesh,North,Tier 1
+C01506,Kerala,South,Tier 2
+C01507,Assam,Northeast,Tier 3
+C01508,Uttar Pradesh,North,Tier 1
+C01509,Punjab,North,Tier 3
+C01510,Karnataka,South,Tier 2
+C01511,Kerala,South,Tier 1
+C01512,Telangana,South,Tier 1
+C01513,Uttar Pradesh,North,Tier 2
+C01514,Odisha,East,Tier 2
+C01515,Telangana,South,Tier 1
+C01516,Maharashtra,West,Tier 1
+C01517,Uttar Pradesh,North,Tier 2
+C01518,Delhi,North,Tier 1
+C01519,Odisha,East,Tier 3
+C01520,Tamil Nadu,South,Tier 3
+C01521,Madhya Pradesh,Central,Tier 2
+C01522,Delhi,North,Tier 1
+C01523,Tamil Nadu,South,Tier 1
+C01524,Tamil Nadu,South,Tier 2
+C01525,Madhya Pradesh,Central,Tier 2
+C01526,Meghalaya,Northeast,Tier 3
+C01527,Bihar,East,Tier 3
+C01528,Maharashtra,West,Tier 3
+C01529,Uttar Pradesh,North,Tier 2
+C01530,Karnataka,South,Tier 3
+C01531,Bihar,East,Tier 2
+C01532,Bihar,East,Tier 3
+C01533,Maharashtra,West,Tier 3
+C01534,Assam,Northeast,Tier 2
+C01535,Chhattisgarh,Central,Tier 2
+C01536,Uttar Pradesh,North,Tier 1
+C01537,Maharashtra,West,Tier 1
+C01538,Uttar Pradesh,North,Tier 3
+C01539,Punjab,North,Tier 2
+C01540,Karnataka,South,Tier 1
+C01541,Maharashtra,West,Tier 3
+C01542,Karnataka,South,Tier 3
+C01543,Karnataka,South,Tier 1
+C01544,Karnataka,South,Tier 1
+C01545,Karnataka,South,Tier 1
+C01546,Madhya Pradesh,Central,Tier 3
+C01547,Uttar Pradesh,North,Tier 2
+C01548,Bihar,East,Tier 2
+C01549,Delhi,North,Tier 1
+C01550,Telangana,South,Tier 1
+C01551,Maharashtra,West,Tier 2
+C01552,Tamil Nadu,South,Tier 2
+C01553,Maharashtra,West,Tier 3
+C01554,Tamil Nadu,South,Tier 2
+C01555,Jharkhand,East,Tier 3
+C01556,Karnataka,South,Tier 1
+C01557,West Bengal,East,Tier 1
+C01558,Delhi,North,Tier 1
+C01559,Jharkhand,East,Tier 3
+C01560,Uttar Pradesh,North,Tier 3
+C01561,Maharashtra,West,Tier 1
+C01562,Madhya Pradesh,Central,Tier 3
+C01563,Bihar,East,Tier 3
+C01564,Maharashtra,West,Tier 1
+C01565,Gujarat,West,Tier 3
+C01566,Jharkhand,East,Tier 3
+C01567,Delhi,North,Tier 1
+C01568,Delhi,North,Tier 1
+C01569,Kerala,South,Tier 1
+C01570,Assam,Northeast,Tier 2
+C01571,Tamil Nadu,South,Tier 1
+C01572,Punjab,North,Tier 2
+C01573,Uttar Pradesh,North,Tier 1
+C01574,Maharashtra,West,Tier 2
+C01575,Madhya Pradesh,Central,Tier 3
+C01576,Jharkhand,East,Tier 2
+C01577,Uttar Pradesh,North,Tier 2
+C01578,Bihar,East,Tier 2
+C01579,Kerala,South,Tier 2
+C01580,Tamil Nadu,South,Tier 1
+C01581,Uttar Pradesh,North,Tier 2
+C01582,Assam,Northeast,Tier 2
+C01583,Telangana,South,Tier 3
+C01584,Uttar Pradesh,North,Tier 3
+C01585,Gujarat,West,Tier 3
+C01586,Bihar,East,Tier 3
+C01587,Uttar Pradesh,North,Tier 3
+C01588,Tamil Nadu,South,Tier 3
+C01589,Uttar Pradesh,North,Tier 3
+C01590,Tamil Nadu,South,Tier 2
+C01591,Chhattisgarh,Central,Tier 3
+C01592,Tamil Nadu,South,Tier 2
+C01593,Kerala,South,Tier 3
+C01594,Bihar,East,Tier 3
+C01595,West Bengal,East,Tier 3
+C01596,Tamil Nadu,South,Tier 2
+C01597,Maharashtra,West,Tier 1
+C01598,Delhi,North,Tier 1
+C01599,Jharkhand,East,Tier 3
+C01600,Chhattisgarh,Central,Tier 2
+C01601,Uttar Pradesh,North,Tier 1
+C01602,Gujarat,West,Tier 2
+C01603,Assam,Northeast,Tier 3
+C01604,Maharashtra,West,Tier 1
+C01605,Kerala,South,Tier 1
+C01606,Gujarat,West,Tier 3
+C01607,Telangana,South,Tier 2
+C01608,Punjab,North,Tier 3
+C01609,Karnataka,South,Tier 2
+C01610,Madhya Pradesh,Central,Tier 3
+C01611,Assam,Northeast,Tier 3
+C01612,Delhi,North,Tier 1
+C01613,Delhi,North,Tier 1
+C01614,Kerala,South,Tier 2
+C01615,Maharashtra,West,Tier 1
+C01616,Karnataka,South,Tier 1
+C01617,Tamil Nadu,South,Tier 2
+C01618,Madhya Pradesh,Central,Tier 2
+C01619,Gujarat,West,Tier 1
+C01620,Gujarat,West,Tier 1
+C01621,Chhattisgarh,Central,Tier 3
+C01622,Odisha,East,Tier 1
+C01623,Tamil Nadu,South,Tier 1
+C01624,Odisha,East,Tier 3
+C01625,Meghalaya,Northeast,Tier 3
+C01626,Kerala,South,Tier 3
+C01627,Maharashtra,West,Tier 1
+C01628,West Bengal,East,Tier 2
+C01629,Bihar,East,Tier 1
+C01630,Tamil Nadu,South,Tier 1
+C01631,Chhattisgarh,Central,Tier 3
+C01632,Bihar,East,Tier 3
+C01633,West Bengal,East,Tier 3
+C01634,Karnataka,South,Tier 3
+C01635,Kerala,South,Tier 2
+C01636,Maharashtra,West,Tier 1
+C01637,Maharashtra,West,Tier 3
+C01638,Maharashtra,West,Tier 2
+C01639,Gujarat,West,Tier 2
+C01640,Maharashtra,West,Tier 3
+C01641,Assam,Northeast,Tier 3
+C01642,Telangana,South,Tier 2
+C01643,Delhi,North,Tier 1
+C01644,Gujarat,West,Tier 1
+C01645,Madhya Pradesh,Central,Tier 1
+C01646,Assam,Northeast,Tier 3
+C01647,Jharkhand,East,Tier 2
+C01648,West Bengal,East,Tier 3
+C01649,Madhya Pradesh,Central,Tier 1
+C01650,Punjab,North,Tier 2
+C01651,Karnataka,South,Tier 1
+C01652,Madhya Pradesh,Central,Tier 3
+C01653,West Bengal,East,Tier 2
+C01654,Karnataka,South,Tier 3
+C01655,Uttar Pradesh,North,Tier 3
+C01656,Kerala,South,Tier 2
+C01657,Telangana,South,Tier 1
+C01658,Punjab,North,Tier 1
+C01659,Uttar Pradesh,North,Tier 3
+C01660,West Bengal,East,Tier 3
+C01661,Bihar,East,Tier 2
+C01662,Tamil Nadu,South,Tier 3
+C01663,Tamil Nadu,South,Tier 1
+C01664,Gujarat,West,Tier 2
+C01665,Maharashtra,West,Tier 2
+C01666,Odisha,East,Tier 3
+C01667,Telangana,South,Tier 2
+C01668,Karnataka,South,Tier 1
+C01669,Gujarat,West,Tier 1
+C01670,Delhi,North,Tier 1
+C01671,Kerala,South,Tier 2
+C01672,Bihar,East,Tier 2
+C01673,Odisha,East,Tier 3
+C01674,Bihar,East,Tier 2
+C01675,West Bengal,East,Tier 2
+C01676,Delhi,North,Tier 1
+C01677,Delhi,North,Tier 1
+C01678,Bihar,East,Tier 2
+C01679,Assam,Northeast,Tier 3
+C01680,Karnataka,South,Tier 1
+C01681,Uttar Pradesh,North,Tier 2
+C01682,Tamil Nadu,South,Tier 1
+C01683,West Bengal,East,Tier 3
+C01684,Bihar,East,Tier 2
+C01685,West Bengal,East,Tier 2
+C01686,Tamil Nadu,South,Tier 3
+C01687,Uttar Pradesh,North,Tier 3
+C01688,Chhattisgarh,Central,Tier 3
+C01689,Tamil Nadu,South,Tier 3
+C01690,Tamil Nadu,South,Tier 2
+C01691,Karnataka,South,Tier 1
+C01692,West Bengal,East,Tier 1
+C01693,Uttar Pradesh,North,Tier 1
+C01694,Delhi,North,Tier 1
+C01695,Assam,Northeast,Tier 3
+C01696,Kerala,South,Tier 1
+C01697,Karnataka,South,Tier 1
+C01698,Uttar Pradesh,North,Tier 2
+C01699,Delhi,North,Tier 1
+C01700,Assam,Northeast,Tier 1
+C01701,Maharashtra,West,Tier 1
+C01702,Odisha,East,Tier 3
+C01703,Assam,Northeast,Tier 2
+C01704,West Bengal,East,Tier 3
+C01705,Gujarat,West,Tier 2
+C01706,Delhi,North,Tier 1
+C01707,Delhi,North,Tier 1
+C01708,Punjab,North,Tier 3
+C01709,West Bengal,East,Tier 2
+C01710,Jharkhand,East,Tier 2
+C01711,Telangana,South,Tier 2
+C01712,West Bengal,East,Tier 3
+C01713,Uttar Pradesh,North,Tier 3
+C01714,Delhi,North,Tier 1
+C01715,Karnataka,South,Tier 2
+C01716,Madhya Pradesh,Central,Tier 3
+C01717,West Bengal,East,Tier 3
+C01718,Tamil Nadu,South,Tier 2
+C01719,Uttar Pradesh,North,Tier 2
+C01720,Delhi,North,Tier 1
+C01721,Kerala,South,Tier 1
+C01722,Maharashtra,West,Tier 1
+C01723,Bihar,East,Tier 3
+C01724,Kerala,South,Tier 3
+C01725,Uttar Pradesh,North,Tier 2
+C01726,Punjab,North,Tier 2
+C01727,Maharashtra,West,Tier 1
+C01728,Assam,Northeast,Tier 1
+C01729,Telangana,South,Tier 2
+C01730,Odisha,East,Tier 1
+C01731,West Bengal,East,Tier 2
+C01732,Punjab,North,Tier 2
+C01733,Maharashtra,West,Tier 1
+C01734,Karnataka,South,Tier 3
+C01735,Kerala,South,Tier 1
+C01736,Telangana,South,Tier 1
+C01737,Uttar Pradesh,North,Tier 1
+C01738,Bihar,East,Tier 3
+C01739,Delhi,North,Tier 1
+C01740,Uttar Pradesh,North,Tier 2
+C01741,Uttar Pradesh,North,Tier 2
+C01742,Telangana,South,Tier 2
+C01743,Punjab,North,Tier 3
+C01744,West Bengal,East,Tier 2
+C01745,West Bengal,East,Tier 1
+C01746,Karnataka,South,Tier 2
+C01747,Maharashtra,West,Tier 2
+C01748,Bihar,East,Tier 3
+C01749,Assam,Northeast,Tier 2
+C01750,Bihar,East,Tier 3
+C01751,Karnataka,South,Tier 1
+C01752,Karnataka,South,Tier 1
+C01753,Chhattisgarh,Central,Tier 2
+C01754,Bihar,East,Tier 1
+C01755,West Bengal,East,Tier 1
+C01756,Gujarat,West,Tier 3
+C01757,Punjab,North,Tier 1
+C01758,Karnataka,South,Tier 2
+C01759,Uttar Pradesh,North,Tier 3
+C01760,Uttar Pradesh,North,Tier 1
+C01761,Karnataka,South,Tier 2
+C01762,Uttar Pradesh,North,Tier 3
+C01763,Odisha,East,Tier 3
+C01764,Chhattisgarh,Central,Tier 2
+C01765,Delhi,North,Tier 1
+C01766,Telangana,South,Tier 2
+C01767,Telangana,South,Tier 1
+C01768,Delhi,North,Tier 1
+C01769,Telangana,South,Tier 3
+C01770,Maharashtra,West,Tier 2
+C01771,Chhattisgarh,Central,Tier 3
+C01772,Gujarat,West,Tier 3
+C01773,Maharashtra,West,Tier 3
+C01774,Jharkhand,East,Tier 2
+C01775,West Bengal,East,Tier 2
+C01776,Karnataka,South,Tier 2
+C01777,Gujarat,West,Tier 3
+C01778,Maharashtra,West,Tier 1
+C01779,Bihar,East,Tier 2
+C01780,West Bengal,East,Tier 1
+C01781,West Bengal,East,Tier 3
+C01782,Uttar Pradesh,North,Tier 3
+C01783,Telangana,South,Tier 1
+C01784,Uttar Pradesh,North,Tier 2
+C01785,Telangana,South,Tier 1
+C01786,Karnataka,South,Tier 1
+C01787,Telangana,South,Tier 1
+C01788,Assam,Northeast,Tier 2
+C01789,Bihar,East,Tier 3
+C01790,Karnataka,South,Tier 3
+C01791,Telangana,South,Tier 2
+C01792,Bihar,East,Tier 2
+C01793,Tamil Nadu,South,Tier 3
+C01794,Maharashtra,West,Tier 1
+C01795,Uttar Pradesh,North,Tier 1
+C01796,Bihar,East,Tier 3
+C01797,Tamil Nadu,South,Tier 3
+C01798,Delhi,North,Tier 1
+C01799,Chhattisgarh,Central,Tier 3
+C01800,Delhi,North,Tier 1
+C01801,Bihar,East,Tier 3
+C01802,Uttar Pradesh,North,Tier 2
+C01803,Chhattisgarh,Central,Tier 2
+C01804,Assam,Northeast,Tier 2
+C01805,Telangana,South,Tier 1
+C01806,West Bengal,East,Tier 3
+C01807,Jharkhand,East,Tier 1
+C01808,Karnataka,South,Tier 1
+C01809,West Bengal,East,Tier 1
+C01810,Maharashtra,West,Tier 3
+C01811,Tamil Nadu,South,Tier 3
+C01812,Kerala,South,Tier 2
+C01813,Assam,Northeast,Tier 1
+C01814,Tamil Nadu,South,Tier 1
+C01815,Maharashtra,West,Tier 3
+C01816,Delhi,North,Tier 1
+C01817,West Bengal,East,Tier 1
+C01818,Tamil Nadu,South,Tier 1
+C01819,Tamil Nadu,South,Tier 1
+C01820,Delhi,North,Tier 1
+C01821,Maharashtra,West,Tier 2
+C01822,Telangana,South,Tier 1
+C01823,Uttar Pradesh,North,Tier 3
+C01824,Bihar,East,Tier 3
+C01825,Kerala,South,Tier 3
+C01826,Karnataka,South,Tier 1
+C01827,West Bengal,East,Tier 2
+C01828,Maharashtra,West,Tier 1
+C01829,Tamil Nadu,South,Tier 2
+C01830,Maharashtra,West,Tier 1
+C01831,Punjab,North,Tier 2
+C01832,Tamil Nadu,South,Tier 2
+C01833,Gujarat,West,Tier 2
+C01834,Uttar Pradesh,North,Tier 2
+C01835,Maharashtra,West,Tier 1
+C01836,Punjab,North,Tier 1
+C01837,Meghalaya,Northeast,Tier 1
+C01838,West Bengal,East,Tier 3
+C01839,Kerala,South,Tier 1
+C01840,Uttar Pradesh,North,Tier 1
+C01841,Uttar Pradesh,North,Tier 3
+C01842,Telangana,South,Tier 3
+C01843,Karnataka,South,Tier 2
+C01844,West Bengal,East,Tier 3
+C01845,Jharkhand,East,Tier 3
+C01846,Uttar Pradesh,North,Tier 3
+C01847,Tamil Nadu,South,Tier 1
+C01848,Assam,Northeast,Tier 2
+C01849,Bihar,East,Tier 2
+C01850,Odisha,East,Tier 3
+C01851,Bihar,East,Tier 3
+C01852,Delhi,North,Tier 1
+C01853,West Bengal,East,Tier 3
+C01854,Jharkhand,East,Tier 3
+C01855,Delhi,North,Tier 1
+C01856,Tamil Nadu,South,Tier 3
+C01857,Delhi,North,Tier 1
+C01858,Karnataka,South,Tier 1
+C01859,Tamil Nadu,South,Tier 1
+C01860,Bihar,East,Tier 3
+C01861,Karnataka,South,Tier 1
+C01862,Maharashtra,West,Tier 1
+C01863,Tamil Nadu,South,Tier 2
+C01864,Tamil Nadu,South,Tier 1
+C01865,Maharashtra,West,Tier 3
+C01866,Karnataka,South,Tier 1
+C01867,Chhattisgarh,Central,Tier 1
+C01868,Uttar Pradesh,North,Tier 3
+C01869,Assam,Northeast,Tier 3
+C01870,Madhya Pradesh,Central,Tier 3
+C01871,Maharashtra,West,Tier 2
+C01872,Bihar,East,Tier 3
+C01873,Uttar Pradesh,North,Tier 3
+C01874,Tamil Nadu,South,Tier 1
+C01875,Uttar Pradesh,North,Tier 1
+C01876,Delhi,North,Tier 1
+C01877,Karnataka,South,Tier 3
+C01878,Jharkhand,East,Tier 3
+C01879,Karnataka,South,Tier 2
+C01880,Maharashtra,West,Tier 3
+C01881,Karnataka,South,Tier 2
+C01882,West Bengal,East,Tier 2
+C01883,Karnataka,South,Tier 1
+C01884,Karnataka,South,Tier 2
+C01885,Karnataka,South,Tier 1
+C01886,Kerala,South,Tier 3
+C01887,Kerala,South,Tier 1
+C01888,Odisha,East,Tier 2
+C01889,Maharashtra,West,Tier 1
+C01890,Kerala,South,Tier 3
+C01891,Delhi,North,Tier 1
+C01892,Delhi,North,Tier 1
+C01893,Karnataka,South,Tier 1
+C01894,Meghalaya,Northeast,Tier 3
+C01895,Odisha,East,Tier 2
+C01896,Tamil Nadu,South,Tier 1
+C01897,Gujarat,West,Tier 3
+C01898,Jharkhand,East,Tier 3
+C01899,Assam,Northeast,Tier 2
+C01900,Tamil Nadu,South,Tier 1
+C01901,Telangana,South,Tier 1
+C01902,Telangana,South,Tier 3
+C01903,Delhi,North,Tier 1
+C01904,Bihar,East,Tier 2
+C01905,Telangana,South,Tier 1
+C01906,Delhi,North,Tier 1
+C01907,Tamil Nadu,South,Tier 3
+C01908,Maharashtra,West,Tier 2
+C01909,Chhattisgarh,Central,Tier 3
+C01910,Delhi,North,Tier 1
+C01911,West Bengal,East,Tier 2
+C01912,Meghalaya,Northeast,Tier 3
+C01913,Punjab,North,Tier 1
+C01914,Kerala,South,Tier 1
+C01915,Madhya Pradesh,Central,Tier 2
+C01916,Uttar Pradesh,North,Tier 3
+C01917,Tamil Nadu,South,Tier 1
+C01918,Madhya Pradesh,Central,Tier 2
+C01919,Karnataka,South,Tier 1
+C01920,Telangana,South,Tier 2
+C01921,Punjab,North,Tier 3
+C01922,Delhi,North,Tier 1
+C01923,Jharkhand,East,Tier 3
+C01924,Delhi,North,Tier 1
+C01925,Uttar Pradesh,North,Tier 3
+C01926,Karnataka,South,Tier 3
+C01927,Maharashtra,West,Tier 2
+C01928,Tamil Nadu,South,Tier 1
+C01929,Maharashtra,West,Tier 3
+C01930,Delhi,North,Tier 1
+C01931,Delhi,North,Tier 1
+C01932,Punjab,North,Tier 2
+C01933,Madhya Pradesh,Central,Tier 2
+C01934,Bihar,East,Tier 2
+C01935,Telangana,South,Tier 2
+C01936,West Bengal,East,Tier 1
+C01937,Maharashtra,West,Tier 1
+C01938,Uttar Pradesh,North,Tier 2
+C01939,Telangana,South,Tier 2
+C01940,Assam,Northeast,Tier 3
+C01941,Maharashtra,West,Tier 2
+C01942,West Bengal,East,Tier 3
+C01943,Uttar Pradesh,North,Tier 3
+C01944,Delhi,North,Tier 1
+C01945,West Bengal,East,Tier 3
+C01946,Maharashtra,West,Tier 1
+C01947,Gujarat,West,Tier 2
+C01948,Tamil Nadu,South,Tier 2
+C01949,Uttar Pradesh,North,Tier 3
+C01950,Uttar Pradesh,North,Tier 3
+C01951,Tamil Nadu,South,Tier 1
+C01952,Karnataka,South,Tier 1
+C01953,Delhi,North,Tier 1
+C01954,Maharashtra,West,Tier 2
+C01955,Maharashtra,West,Tier 1
+C01956,Chhattisgarh,Central,Tier 3
+C01957,Kerala,South,Tier 1
+C01958,Karnataka,South,Tier 2
+C01959,Karnataka,South,Tier 1
+C01960,Punjab,North,Tier 3
+C01961,Uttar Pradesh,North,Tier 3
+C01962,Maharashtra,West,Tier 1
+C01963,West Bengal,East,Tier 3
+C01964,Maharashtra,West,Tier 1
+C01965,Kerala,South,Tier 3
+C01966,Maharashtra,West,Tier 1
+C01967,Odisha,East,Tier 2
+C01968,West Bengal,East,Tier 1
+C01969,Assam,Northeast,Tier 1
+C01970,Delhi,North,Tier 1
+C01971,Uttar Pradesh,North,Tier 3
+C01972,Maharashtra,West,Tier 1
+C01973,Uttar Pradesh,North,Tier 3
+C01974,Gujarat,West,Tier 3
+C01975,West Bengal,East,Tier 2
+C01976,Maharashtra,West,Tier 1
+C01977,Chhattisgarh,Central,Tier 3
+C01978,West Bengal,East,Tier 2
+C01979,Chhattisgarh,Central,Tier 1
+C01980,West Bengal,East,Tier 3
+C01981,Madhya Pradesh,Central,Tier 2
+C01982,Delhi,North,Tier 1
+C01983,Karnataka,South,Tier 1
+C01984,Tamil Nadu,South,Tier 2
+C01985,Delhi,North,Tier 1
+C01986,Telangana,South,Tier 2
+C01987,Telangana,South,Tier 3
+C01988,Maharashtra,West,Tier 1
+C01989,Punjab,North,Tier 3
+C01990,West Bengal,East,Tier 2
+C01991,Karnataka,South,Tier 1
+C01992,Assam,Northeast,Tier 3
+C01993,Karnataka,South,Tier 2
+C01994,Gujarat,West,Tier 1
+C01995,Jharkhand,East,Tier 3
+C01996,Tamil Nadu,South,Tier 1
+C01997,Maharashtra,West,Tier 3
+C01998,Bihar,East,Tier 3
+C01999,Tamil Nadu,South,Tier 1
+C02000,Gujarat,West,Tier 2
+C02001,West Bengal,East,Tier 2
+C02002,Karnataka,South,Tier 1
+C02003,Delhi,North,Tier 1
+C02004,Kerala,South,Tier 1
+C02005,Maharashtra,West,Tier 1
+C02006,Maharashtra,West,Tier 1
+C02007,Maharashtra,West,Tier 1
+C02008,Uttar Pradesh,North,Tier 3
+C02009,Chhattisgarh,Central,Tier 1
+C02010,Tamil Nadu,South,Tier 3
+C02011,West Bengal,East,Tier 1
+C02012,Chhattisgarh,Central,Tier 2
+C02013,Maharashtra,West,Tier 2
+C02014,Maharashtra,West,Tier 1
+C02015,Uttar Pradesh,North,Tier 2
+C02016,Kerala,South,Tier 3
+C02017,Gujarat,West,Tier 3
+C02018,Tamil Nadu,South,Tier 2
+C02019,Uttar Pradesh,North,Tier 1
+C02020,Chhattisgarh,Central,Tier 2
+C02021,Maharashtra,West,Tier 3
+C02022,Maharashtra,West,Tier 2
+C02023,Maharashtra,West,Tier 1
+C02024,Jharkhand,East,Tier 3
+C02025,Kerala,South,Tier 3
+C02026,Tamil Nadu,South,Tier 3
+C02027,Bihar,East,Tier 3
+C02028,West Bengal,East,Tier 2
+C02029,Gujarat,West,Tier 2
+C02030,Madhya Pradesh,Central,Tier 2
+C02031,Karnataka,South,Tier 2
+C02032,Punjab,North,Tier 2
+C02033,Chhattisgarh,Central,Tier 2
+C02034,Karnataka,South,Tier 1
+C02035,Maharashtra,West,Tier 2
+C02036,Karnataka,South,Tier 1
+C02037,West Bengal,East,Tier 1
+C02038,Odisha,East,Tier 3
+C02039,Kerala,South,Tier 2
+C02040,Maharashtra,West,Tier 2
+C02041,Tamil Nadu,South,Tier 3
+C02042,Karnataka,South,Tier 1
+C02043,Uttar Pradesh,North,Tier 1
+C02044,Telangana,South,Tier 1
+C02045,Tamil Nadu,South,Tier 2
+C02046,Madhya Pradesh,Central,Tier 1
+C02047,West Bengal,East,Tier 3
+C02048,Telangana,South,Tier 1
+C02049,West Bengal,East,Tier 1
+C02050,Tamil Nadu,South,Tier 1
+C02051,Odisha,East,Tier 2
+C02052,Maharashtra,West,Tier 2
+C02053,Meghalaya,Northeast,Tier 3
+C02054,Delhi,North,Tier 1
+C02055,Maharashtra,West,Tier 3
+C02056,Tamil Nadu,South,Tier 2
+C02057,Delhi,North,Tier 1
+C02058,Tamil Nadu,South,Tier 2
+C02059,Meghalaya,Northeast,Tier 3
+C02060,Uttar Pradesh,North,Tier 3
+C02061,Madhya Pradesh,Central,Tier 1
+C02062,Jharkhand,East,Tier 2
+C02063,Karnataka,South,Tier 1
+C02064,Uttar Pradesh,North,Tier 1
+C02065,Karnataka,South,Tier 1
+C02066,Kerala,South,Tier 2
+C02067,Telangana,South,Tier 3
+C02068,Kerala,South,Tier 1
+C02069,Jharkhand,East,Tier 2
+C02070,Maharashtra,West,Tier 1
+C02071,Telangana,South,Tier 1
+C02072,Maharashtra,West,Tier 1
+C02073,Uttar Pradesh,North,Tier 2
+C02074,Tamil Nadu,South,Tier 2
+C02075,West Bengal,East,Tier 2
+C02076,Gujarat,West,Tier 1
+C02077,Tamil Nadu,South,Tier 2
+C02078,Maharashtra,West,Tier 3
+C02079,Madhya Pradesh,Central,Tier 3
+C02080,Odisha,East,Tier 2
+C02081,Bihar,East,Tier 3
+C02082,Assam,Northeast,Tier 2
+C02083,Telangana,South,Tier 3
+C02084,West Bengal,East,Tier 3
+C02085,Tamil Nadu,South,Tier 2
+C02086,Gujarat,West,Tier 2
+C02087,Kerala,South,Tier 1
+C02088,Delhi,North,Tier 1
+C02089,Telangana,South,Tier 2
+C02090,Karnataka,South,Tier 2
+C02091,Gujarat,West,Tier 1
+C02092,Uttar Pradesh,North,Tier 1
+C02093,Karnataka,South,Tier 2
+C02094,Karnataka,South,Tier 1
+C02095,Madhya Pradesh,Central,Tier 3
+C02096,Delhi,North,Tier 1
+C02097,Tamil Nadu,South,Tier 3
+C02098,Tamil Nadu,South,Tier 1
+C02099,Maharashtra,West,Tier 1
+C02100,Bihar,East,Tier 3
+C02101,Assam,Northeast,Tier 3
+C02102,Karnataka,South,Tier 2
+C02103,Karnataka,South,Tier 1
+C02104,Gujarat,West,Tier 1
+C02105,West Bengal,East,Tier 3
+C02106,West Bengal,East,Tier 1
+C02107,Tamil Nadu,South,Tier 2
+C02108,Punjab,North,Tier 3
+C02109,Bihar,East,Tier 3
+C02110,Gujarat,West,Tier 2
+C02111,West Bengal,East,Tier 1
+C02112,Telangana,South,Tier 1
+C02113,Maharashtra,West,Tier 1
+C02114,Madhya Pradesh,Central,Tier 3
+C02115,Maharashtra,West,Tier 1
+C02116,Telangana,South,Tier 1
+C02117,Delhi,North,Tier 1
+C02118,Telangana,South,Tier 1
+C02119,West Bengal,East,Tier 3
+C02120,Maharashtra,West,Tier 1
+C02121,West Bengal,East,Tier 2
+C02122,Gujarat,West,Tier 3
+C02123,Telangana,South,Tier 3
+C02124,Delhi,North,Tier 1
+C02125,Telangana,South,Tier 1
+C02126,Odisha,East,Tier 2
+C02127,Maharashtra,West,Tier 2
+C02128,Delhi,North,Tier 1
+C02129,Bihar,East,Tier 3
+C02130,Telangana,South,Tier 2
+C02131,Assam,Northeast,Tier 2
+C02132,Karnataka,South,Tier 1
+C02133,Odisha,East,Tier 3
+C02134,Uttar Pradesh,North,Tier 2
+C02135,Uttar Pradesh,North,Tier 3
+C02136,Karnataka,South,Tier 1
+C02137,Tamil Nadu,South,Tier 3
+C02138,Gujarat,West,Tier 3
+C02139,Delhi,North,Tier 1
+C02140,Jharkhand,East,Tier 3
+C02141,Delhi,North,Tier 1
+C02142,Telangana,South,Tier 2
+C02143,Kerala,South,Tier 3
+C02144,Odisha,East,Tier 1
+C02145,Tamil Nadu,South,Tier 2
+C02146,Gujarat,West,Tier 3
+C02147,Karnataka,South,Tier 1
+C02148,Kerala,South,Tier 1
+C02149,Kerala,South,Tier 3
+C02150,Gujarat,West,Tier 2
+C02151,Karnataka,South,Tier 1
+C02152,Bihar,East,Tier 2
+C02153,Gujarat,West,Tier 1
+C02154,Tamil Nadu,South,Tier 2
+C02155,West Bengal,East,Tier 1
+C02156,Bihar,East,Tier 1
+C02157,Assam,Northeast,Tier 3
+C02158,Delhi,North,Tier 1
+C02159,Tamil Nadu,South,Tier 1
+C02160,Assam,Northeast,Tier 3
+C02161,Tamil Nadu,South,Tier 2
+C02162,Gujarat,West,Tier 1
+C02163,Maharashtra,West,Tier 2
+C02164,Karnataka,South,Tier 3
+C02165,Odisha,East,Tier 1
+C02166,Tamil Nadu,South,Tier 2
+C02167,Maharashtra,West,Tier 2
+C02168,Gujarat,West,Tier 1
+C02169,Kerala,South,Tier 1
+C02170,Karnataka,South,Tier 1
+C02171,Tamil Nadu,South,Tier 3
+C02172,Maharashtra,West,Tier 1
+C02173,Uttar Pradesh,North,Tier 1
+C02174,Punjab,North,Tier 3
+C02175,Karnataka,South,Tier 1
+C02176,Karnataka,South,Tier 1
+C02177,Odisha,East,Tier 3
+C02178,Maharashtra,West,Tier 1
+C02179,Gujarat,West,Tier 3
+C02180,Chhattisgarh,Central,Tier 3
+C02181,West Bengal,East,Tier 3
+C02182,Odisha,East,Tier 3
+C02183,Telangana,South,Tier 3
+C02184,Punjab,North,Tier 2
+C02185,Gujarat,West,Tier 2
+C02186,Bihar,East,Tier 3
+C02187,Karnataka,South,Tier 1
+C02188,Gujarat,West,Tier 1
+C02189,Tamil Nadu,South,Tier 1
+C02190,Telangana,South,Tier 1
+C02191,Uttar Pradesh,North,Tier 2
+C02192,West Bengal,East,Tier 1
+C02193,Telangana,South,Tier 1
+C02194,Tamil Nadu,South,Tier 2
+C02195,Delhi,North,Tier 1
+C02196,Maharashtra,West,Tier 1
+C02197,West Bengal,East,Tier 3
+C02198,Odisha,East,Tier 3
+C02199,Maharashtra,West,Tier 1
+C02200,Meghalaya,Northeast,Tier 2
+C02201,Maharashtra,West,Tier 1
+C02202,Telangana,South,Tier 3
+C02203,Maharashtra,West,Tier 1
+C02204,Delhi,North,Tier 1
+C02205,Tamil Nadu,South,Tier 2
+C02206,Telangana,South,Tier 1
+C02207,Delhi,North,Tier 1
+C02208,West Bengal,East,Tier 3
+C02209,Gujarat,West,Tier 1
+C02210,West Bengal,East,Tier 1
+C02211,Bihar,East,Tier 2
+C02212,Telangana,South,Tier 2
+C02213,Telangana,South,Tier 3
+C02214,Madhya Pradesh,Central,Tier 3
+C02215,Tamil Nadu,South,Tier 3
+C02216,Madhya Pradesh,Central,Tier 2
+C02217,Karnataka,South,Tier 1
+C02218,Delhi,North,Tier 1
+C02219,Uttar Pradesh,North,Tier 2
+C02220,Maharashtra,West,Tier 3
+C02221,Tamil Nadu,South,Tier 3
+C02222,Assam,Northeast,Tier 3
+C02223,Telangana,South,Tier 1
+C02224,Punjab,North,Tier 1
+C02225,Madhya Pradesh,Central,Tier 3
+C02226,Meghalaya,Northeast,Tier 3
+C02227,Uttar Pradesh,North,Tier 2
+C02228,Karnataka,South,Tier 1
+C02229,West Bengal,East,Tier 2
+C02230,Karnataka,South,Tier 1
+C02231,Jharkhand,East,Tier 2
+C02232,Maharashtra,West,Tier 2
+C02233,Telangana,South,Tier 2
+C02234,Maharashtra,West,Tier 1
+C02235,Telangana,South,Tier 1
+C02236,Maharashtra,West,Tier 1
+C02237,Uttar Pradesh,North,Tier 3
+C02238,Bihar,East,Tier 2
+C02239,Uttar Pradesh,North,Tier 3
+C02240,Tamil Nadu,South,Tier 1
+C02241,Madhya Pradesh,Central,Tier 2
+C02242,Karnataka,South,Tier 1
+C02243,West Bengal,East,Tier 1
+C02244,Delhi,North,Tier 1
+C02245,Delhi,North,Tier 1
+C02246,Chhattisgarh,Central,Tier 2
+C02247,Uttar Pradesh,North,Tier 3
+C02248,Odisha,East,Tier 3
+C02249,Tamil Nadu,South,Tier 1
+C02250,Delhi,North,Tier 1
+C02251,Gujarat,West,Tier 1
+C02252,Tamil Nadu,South,Tier 2
+C02253,Punjab,North,Tier 3
+C02254,Karnataka,South,Tier 2
+C02255,Delhi,North,Tier 1
+C02256,Delhi,North,Tier 1
+C02257,Madhya Pradesh,Central,Tier 3
+C02258,Delhi,North,Tier 1
+C02259,Punjab,North,Tier 3
+C02260,Bihar,East,Tier 2
+C02261,Punjab,North,Tier 1
+C02262,Uttar Pradesh,North,Tier 2
+C02263,Bihar,East,Tier 3
+C02264,Uttar Pradesh,North,Tier 3
+C02265,Telangana,South,Tier 1
+C02266,Chhattisgarh,Central,Tier 3
+C02267,Maharashtra,West,Tier 3
+C02268,Punjab,North,Tier 3
+C02269,Chhattisgarh,Central,Tier 3
+C02270,Uttar Pradesh,North,Tier 2
+C02271,Telangana,South,Tier 1
+C02272,West Bengal,East,Tier 1
+C02273,Maharashtra,West,Tier 1
+C02274,Madhya Pradesh,Central,Tier 3
+C02275,Maharashtra,West,Tier 1
+C02276,Karnataka,South,Tier 1
+C02277,Kerala,South,Tier 2
+C02278,Maharashtra,West,Tier 1
+C02279,Tamil Nadu,South,Tier 2
+C02280,Uttar Pradesh,North,Tier 3
+C02281,Delhi,North,Tier 1
+C02282,Telangana,South,Tier 1
+C02283,Karnataka,South,Tier 1
+C02284,Karnataka,South,Tier 1
+C02285,Bihar,East,Tier 3
+C02286,Meghalaya,Northeast,Tier 3
+C02287,Uttar Pradesh,North,Tier 3
+C02288,Tamil Nadu,South,Tier 2
+C02289,Maharashtra,West,Tier 2
+C02290,Uttar Pradesh,North,Tier 3
+C02291,Gujarat,West,Tier 3
+C02292,Tamil Nadu,South,Tier 1
+C02293,Delhi,North,Tier 1
+C02294,West Bengal,East,Tier 3
+C02295,Assam,Northeast,Tier 2
+C02296,Madhya Pradesh,Central,Tier 2
+C02297,Uttar Pradesh,North,Tier 3
+C02298,Tamil Nadu,South,Tier 3
+C02299,Madhya Pradesh,Central,Tier 3
+C02300,Gujarat,West,Tier 3
+C02301,Kerala,South,Tier 3
+C02302,Gujarat,West,Tier 2
+C02303,Assam,Northeast,Tier 2
+C02304,Kerala,South,Tier 1
+C02305,Bihar,East,Tier 3
+C02306,West Bengal,East,Tier 3
+C02307,West Bengal,East,Tier 2
+C02308,Gujarat,West,Tier 3
+C02309,Jharkhand,East,Tier 3
+C02310,West Bengal,East,Tier 1
+C02311,West Bengal,East,Tier 3
+C02312,Assam,Northeast,Tier 1
+C02313,Delhi,North,Tier 1
+C02314,Uttar Pradesh,North,Tier 3
+C02315,Tamil Nadu,South,Tier 1
+C02316,Karnataka,South,Tier 1
+C02317,Maharashtra,West,Tier 3
+C02318,Maharashtra,West,Tier 3
+C02319,Assam,Northeast,Tier 1
+C02320,Maharashtra,West,Tier 1
+C02321,Madhya Pradesh,Central,Tier 3
+C02322,Maharashtra,West,Tier 1
+C02323,Telangana,South,Tier 2
+C02324,Gujarat,West,Tier 3
+C02325,Jharkhand,East,Tier 2
+C02326,Telangana,South,Tier 1
+C02327,Odisha,East,Tier 3
+C02328,Maharashtra,West,Tier 3
+C02329,West Bengal,East,Tier 1
+C02330,Karnataka,South,Tier 3
+C02331,Bihar,East,Tier 3
+C02332,Punjab,North,Tier 2
+C02333,Punjab,North,Tier 2
+C02334,Madhya Pradesh,Central,Tier 2
+C02335,Bihar,East,Tier 1
+C02336,Maharashtra,West,Tier 3
+C02337,Telangana,South,Tier 1
+C02338,Maharashtra,West,Tier 1
+C02339,Karnataka,South,Tier 3
+C02340,Karnataka,South,Tier 1
+C02341,Gujarat,West,Tier 3
+C02342,Bihar,East,Tier 3
+C02343,Karnataka,South,Tier 1
+C02344,Delhi,North,Tier 1
+C02345,Karnataka,South,Tier 1
+C02346,Madhya Pradesh,Central,Tier 2
+C02347,Kerala,South,Tier 2
+C02348,Madhya Pradesh,Central,Tier 1
+C02349,Bihar,East,Tier 1
+C02350,Uttar Pradesh,North,Tier 3
+C02351,Bihar,East,Tier 3
+C02352,Karnataka,South,Tier 2
+C02353,Delhi,North,Tier 1
+C02354,Karnataka,South,Tier 2
+C02355,Karnataka,South,Tier 1
+C02356,Uttar Pradesh,North,Tier 3
+C02357,Karnataka,South,Tier 1
+C02358,Karnataka,South,Tier 3
+C02359,Tamil Nadu,South,Tier 2
+C02360,Telangana,South,Tier 3
+C02361,Gujarat,West,Tier 1
+C02362,Kerala,South,Tier 1
+C02363,Gujarat,West,Tier 2
+C02364,Tamil Nadu,South,Tier 1
+C02365,Tamil Nadu,South,Tier 1
+C02366,Uttar Pradesh,North,Tier 3
+C02367,West Bengal,East,Tier 2
+C02368,Karnataka,South,Tier 2
+C02369,Uttar Pradesh,North,Tier 3
+C02370,Meghalaya,Northeast,Tier 2
+C02371,West Bengal,East,Tier 2
+C02372,Madhya Pradesh,Central,Tier 3
+C02373,Karnataka,South,Tier 1
+C02374,Gujarat,West,Tier 1
+C02375,Karnataka,South,Tier 2
+C02376,Uttar Pradesh,North,Tier 3
+C02377,Tamil Nadu,South,Tier 2
+C02378,Karnataka,South,Tier 3
+C02379,Chhattisgarh,Central,Tier 3
+C02380,Odisha,East,Tier 1
+C02381,Delhi,North,Tier 1
+C02382,Odisha,East,Tier 1
+C02383,Uttar Pradesh,North,Tier 3
+C02384,Karnataka,South,Tier 1
+C02385,Uttar Pradesh,North,Tier 3
+C02386,Gujarat,West,Tier 1
+C02387,Uttar Pradesh,North,Tier 3
+C02388,Odisha,East,Tier 3
+C02389,Kerala,South,Tier 2
+C02390,West Bengal,East,Tier 1
+C02391,Uttar Pradesh,North,Tier 2
+C02392,West Bengal,East,Tier 2
+C02393,Kerala,South,Tier 3
+C02394,Madhya Pradesh,Central,Tier 3
+C02395,Maharashtra,West,Tier 3
+C02396,Odisha,East,Tier 2
+C02397,Maharashtra,West,Tier 2
+C02398,Kerala,South,Tier 3
+C02399,Bihar,East,Tier 3
+C02400,Madhya Pradesh,Central,Tier 2
+C02401,Uttar Pradesh,North,Tier 2
+C02402,Telangana,South,Tier 1
+C02403,Delhi,North,Tier 1
+C02404,West Bengal,East,Tier 3
+C02405,Karnataka,South,Tier 1
+C02406,Karnataka,South,Tier 2
+C02407,West Bengal,East,Tier 1
+C02408,Punjab,North,Tier 2
+C02409,Tamil Nadu,South,Tier 3
+C02410,Delhi,North,Tier 1
+C02411,Uttar Pradesh,North,Tier 3
+C02412,West Bengal,East,Tier 1
+C02413,Madhya Pradesh,Central,Tier 2
+C02414,Tamil Nadu,South,Tier 2
+C02415,Karnataka,South,Tier 1
+C02416,Punjab,North,Tier 3
+C02417,Bihar,East,Tier 2
+C02418,West Bengal,East,Tier 1
+C02419,Delhi,North,Tier 1
+C02420,Maharashtra,West,Tier 1
+C02421,Madhya Pradesh,Central,Tier 1
+C02422,Kerala,South,Tier 2
+C02423,Jharkhand,East,Tier 3
+C02424,Tamil Nadu,South,Tier 1
+C02425,Delhi,North,Tier 1
+C02426,Jharkhand,East,Tier 3
+C02427,Uttar Pradesh,North,Tier 3
+C02428,Telangana,South,Tier 2
+C02429,Assam,Northeast,Tier 3
+C02430,Odisha,East,Tier 3
+C02431,West Bengal,East,Tier 3
+C02432,Telangana,South,Tier 1
+C02433,Odisha,East,Tier 3
+C02434,Delhi,North,Tier 1
+C02435,Assam,Northeast,Tier 2
+C02436,Assam,Northeast,Tier 1
+C02437,Gujarat,West,Tier 3
+C02438,Uttar Pradesh,North,Tier 2
+C02439,Madhya Pradesh,Central,Tier 2
+C02440,Kerala,South,Tier 1
+C02441,Tamil Nadu,South,Tier 2
+C02442,Telangana,South,Tier 1
+C02443,Tamil Nadu,South,Tier 2
+C02444,Jharkhand,East,Tier 3
+C02445,Delhi,North,Tier 1
+C02446,Punjab,North,Tier 2
+C02447,Delhi,North,Tier 1
+C02448,Maharashtra,West,Tier 1
+C02449,Maharashtra,West,Tier 2
+C02450,West Bengal,East,Tier 2
+C02451,Delhi,North,Tier 1
+C02452,Assam,Northeast,Tier 2
+C02453,Karnataka,South,Tier 2
+C02454,Bihar,East,Tier 3
+C02455,West Bengal,East,Tier 3
+C02456,Uttar Pradesh,North,Tier 3
+C02457,Maharashtra,West,Tier 1
+C02458,Karnataka,South,Tier 1
+C02459,Delhi,North,Tier 1
+C02460,Telangana,South,Tier 1
+C02461,Gujarat,West,Tier 1
+C02462,Tamil Nadu,South,Tier 3
+C02463,Gujarat,West,Tier 2
+C02464,Jharkhand,East,Tier 2
+C02465,Maharashtra,West,Tier 3
+C02466,Maharashtra,West,Tier 1
+C02467,Punjab,North,Tier 2
+C02468,Kerala,South,Tier 2
+C02469,Karnataka,South,Tier 1
+C02470,Delhi,North,Tier 1
+C02471,Maharashtra,West,Tier 1
+C02472,Telangana,South,Tier 1
+C02473,Uttar Pradesh,North,Tier 2
+C02474,West Bengal,East,Tier 2
+C02475,Maharashtra,West,Tier 1
+C02476,Tamil Nadu,South,Tier 1
+C02477,Maharashtra,West,Tier 1
+C02478,Jharkhand,East,Tier 2
+C02479,Punjab,North,Tier 3
+C02480,Telangana,South,Tier 1
+C02481,Kerala,South,Tier 2
+C02482,West Bengal,East,Tier 2
+C02483,Maharashtra,West,Tier 3
+C02484,Bihar,East,Tier 3
+C02485,Telangana,South,Tier 3
+C02486,West Bengal,East,Tier 2
+C02487,Karnataka,South,Tier 1
+C02488,Punjab,North,Tier 3
+C02489,Tamil Nadu,South,Tier 1
+C02490,Uttar Pradesh,North,Tier 3
+C02491,Gujarat,West,Tier 2
+C02492,West Bengal,East,Tier 3
+C02493,Tamil Nadu,South,Tier 2
+C02494,Punjab,North,Tier 3
+C02495,Maharashtra,West,Tier 3
+C02496,Odisha,East,Tier 2
+C02497,Delhi,North,Tier 1
+C02498,Tamil Nadu,South,Tier 1
+C02499,Maharashtra,West,Tier 1
+C02500,West Bengal,East,Tier 2
+C02501,Gujarat,West,Tier 1
+C02502,Telangana,South,Tier 1
+C02503,Maharashtra,West,Tier 1
+C02504,Tamil Nadu,South,Tier 1
+C02505,Punjab,North,Tier 2
+C02506,Delhi,North,Tier 1
+C02507,Karnataka,South,Tier 2
+C02508,Tamil Nadu,South,Tier 1
+C02509,Maharashtra,West,Tier 1
+C02510,Delhi,North,Tier 1
+C02511,Delhi,North,Tier 1
+C02512,Tamil Nadu,South,Tier 3
+C02513,Odisha,East,Tier 3
+C02514,Delhi,North,Tier 2
+C02515,Jharkhand,East,Tier 3
+C02516,Assam,Northeast,Tier 2
+C02517,Maharashtra,West,Tier 2
+C02518,Punjab,North,Tier 2
+C02519,Chhattisgarh,Central,Tier 1
+C02520,West Bengal,East,Tier 2
+C02521,Tamil Nadu,South,Tier 1
+C02522,Maharashtra,West,Tier 1
+C02523,Bihar,East,Tier 3
+C02524,Maharashtra,West,Tier 1
+C02525,Tamil Nadu,South,Tier 2
+C02526,Maharashtra,West,Tier 1
+C02527,Karnataka,South,Tier 3
+C02528,Punjab,North,Tier 3
+C02529,Tamil Nadu,South,Tier 1
+C02530,Uttar Pradesh,North,Tier 2
+C02531,Jharkhand,East,Tier 3
+C02532,Karnataka,South,Tier 3
+C02533,Maharashtra,West,Tier 1
+C02534,Madhya Pradesh,Central,Tier 3
+C02535,Tamil Nadu,South,Tier 1
+C02536,Delhi,North,Tier 1
+C02537,Punjab,North,Tier 1
+C02538,Telangana,South,Tier 1
+C02539,Assam,Northeast,Tier 3
+C02540,Karnataka,South,Tier 1
+C02541,Uttar Pradesh,North,Tier 1
+C02542,Jharkhand,East,Tier 3
+C02543,Karnataka,South,Tier 1
+C02544,Madhya Pradesh,Central,Tier 3
+C02545,Kerala,South,Tier 1
+C02546,West Bengal,East,Tier 2
+C02547,Telangana,South,Tier 2
+C02548,Karnataka,South,Tier 1
+C02549,Maharashtra,West,Tier 1
+C02550,Telangana,South,Tier 1
+C02551,Kerala,South,Tier 3
+C02552,Tamil Nadu,South,Tier 1
+C02553,Tamil Nadu,South,Tier 1
+C02554,Punjab,North,Tier 2
+C02555,West Bengal,East,Tier 3
+C02556,Uttar Pradesh,North,Tier 3
+C02557,Delhi,North,Tier 2
+C02558,Uttar Pradesh,North,Tier 1
+C02559,Uttar Pradesh,North,Tier 2
+C02560,Bihar,East,Tier 2
+C02561,Chhattisgarh,Central,Tier 3
+C02562,Karnataka,South,Tier 1
+C02563,Madhya Pradesh,Central,Tier 2
+C02564,Karnataka,South,Tier 1
+C02565,Karnataka,South,Tier 1
+C02566,Maharashtra,West,Tier 1
+C02567,Karnataka,South,Tier 1
+C02568,West Bengal,East,Tier 1
+C02569,Telangana,South,Tier 1
+C02570,Odisha,East,Tier 3
+C02571,Assam,Northeast,Tier 3
+C02572,Gujarat,West,Tier 1
+C02573,Telangana,South,Tier 3
+C02574,Tamil Nadu,South,Tier 3
+C02575,Telangana,South,Tier 2
+C02576,Uttar Pradesh,North,Tier 3
+C02577,West Bengal,East,Tier 2
+C02578,Tamil Nadu,South,Tier 1
+C02579,Assam,Northeast,Tier 2
+C02580,Punjab,North,Tier 3
+C02581,Chhattisgarh,Central,Tier 1
+C02582,Tamil Nadu,South,Tier 1
+C02583,Jharkhand,East,Tier 3
+C02584,Karnataka,South,Tier 2
+C02585,Meghalaya,Northeast,Tier 3
+C02586,West Bengal,East,Tier 3
+C02587,West Bengal,East,Tier 2
+C02588,Kerala,South,Tier 2
+C02589,Karnataka,South,Tier 1
+C02590,Gujarat,West,Tier 2
+C02591,Gujarat,West,Tier 1
+C02592,Kerala,South,Tier 3
+C02593,Maharashtra,West,Tier 1
+C02594,Uttar Pradesh,North,Tier 3
+C02595,Telangana,South,Tier 1
+C02596,Maharashtra,West,Tier 1
+C02597,Maharashtra,West,Tier 3
+C02598,Telangana,South,Tier 1
+C02599,Bihar,East,Tier 3
+C02600,West Bengal,East,Tier 1
+C02601,West Bengal,East,Tier 1
+C02602,Maharashtra,West,Tier 2
+C02603,Maharashtra,West,Tier 1
+C02604,West Bengal,East,Tier 2
+C02605,Kerala,South,Tier 2
+C02606,Gujarat,West,Tier 2
+C02607,Uttar Pradesh,North,Tier 3
+C02608,Maharashtra,West,Tier 1
+C02609,Maharashtra,West,Tier 3
+C02610,Tamil Nadu,South,Tier 2
+C02611,Karnataka,South,Tier 1
+C02612,Delhi,North,Tier 1
+C02613,Karnataka,South,Tier 2
+C02614,Karnataka,South,Tier 2
+C02615,Tamil Nadu,South,Tier 1
+C02616,Meghalaya,Northeast,Tier 2
+C02617,Madhya Pradesh,Central,Tier 3
+C02618,Madhya Pradesh,Central,Tier 2
+C02619,Chhattisgarh,Central,Tier 3
+C02620,Karnataka,South,Tier 3
+C02621,Kerala,South,Tier 1
+C02622,Tamil Nadu,South,Tier 2
+C02623,Tamil Nadu,South,Tier 1
+C02624,Maharashtra,West,Tier 2
+C02625,Delhi,North,Tier 1
+C02626,Delhi,North,Tier 1
+C02627,Delhi,North,Tier 1
+C02628,Punjab,North,Tier 1
+C02629,Bihar,East,Tier 3
+C02630,Delhi,North,Tier 1
+C02631,Tamil Nadu,South,Tier 2
+C02632,Tamil Nadu,South,Tier 3
+C02633,Tamil Nadu,South,Tier 1
+C02634,Telangana,South,Tier 2
+C02635,Bihar,East,Tier 3
+C02636,Tamil Nadu,South,Tier 3
+C02637,Maharashtra,West,Tier 1
+C02638,Jharkhand,East,Tier 2
+C02639,West Bengal,East,Tier 2
+C02640,Karnataka,South,Tier 1
+C02641,Uttar Pradesh,North,Tier 3
+C02642,Tamil Nadu,South,Tier 3
+C02643,Gujarat,West,Tier 1
+C02644,Karnataka,South,Tier 1
+C02645,Maharashtra,West,Tier 2
+C02646,Uttar Pradesh,North,Tier 2
+C02647,Tamil Nadu,South,Tier 1
+C02648,West Bengal,East,Tier 2
+C02649,Delhi,North,Tier 1
+C02650,Karnataka,South,Tier 2
+C02651,Bihar,East,Tier 3
+C02652,Maharashtra,West,Tier 1
+C02653,Odisha,East,Tier 3
+C02654,Jharkhand,East,Tier 1
+C02655,Gujarat,West,Tier 2
+C02656,Madhya Pradesh,Central,Tier 3
+C02657,Chhattisgarh,Central,Tier 3
+C02658,Kerala,South,Tier 2
+C02659,Maharashtra,West,Tier 1
+C02660,Tamil Nadu,South,Tier 2
+C02661,Delhi,North,Tier 1
+C02662,West Bengal,East,Tier 3
+C02663,West Bengal,East,Tier 3
+C02664,Delhi,North,Tier 1
+C02665,Uttar Pradesh,North,Tier 3
+C02666,Maharashtra,West,Tier 2
+C02667,Punjab,North,Tier 3
+C02668,Karnataka,South,Tier 3
+C02669,Maharashtra,West,Tier 2
+C02670,Madhya Pradesh,Central,Tier 2
+C02671,Karnataka,South,Tier 1
+C02672,Bihar,East,Tier 2
+C02673,Jharkhand,East,Tier 3
+C02674,Jharkhand,East,Tier 2
+C02675,Bihar,East,Tier 2
+C02676,Uttar Pradesh,North,Tier 2
+C02677,Kerala,South,Tier 2
+C02678,Uttar Pradesh,North,Tier 1
+C02679,Gujarat,West,Tier 1
+C02680,Maharashtra,West,Tier 2
+C02681,Delhi,North,Tier 2
+C02682,Maharashtra,West,Tier 1
+C02683,Jharkhand,East,Tier 2
+C02684,Madhya Pradesh,Central,Tier 3
+C02685,Tamil Nadu,South,Tier 3
+C02686,Odisha,East,Tier 3
+C02687,Telangana,South,Tier 1
+C02688,Kerala,South,Tier 1
+C02689,Uttar Pradesh,North,Tier 3
+C02690,Assam,Northeast,Tier 3
+C02691,Madhya Pradesh,Central,Tier 1
+C02692,Bihar,East,Tier 3
+C02693,Telangana,South,Tier 1
+C02694,Maharashtra,West,Tier 2
+C02695,Uttar Pradesh,North,Tier 3
+C02696,Gujarat,West,Tier 1
+C02697,Kerala,South,Tier 1
+C02698,Karnataka,South,Tier 2
+C02699,Odisha,East,Tier 3
+C02700,Kerala,South,Tier 1
+C02701,Gujarat,West,Tier 2
+C02702,Uttar Pradesh,North,Tier 2
+C02703,Tamil Nadu,South,Tier 1
+C02704,Delhi,North,Tier 1
+C02705,Tamil Nadu,South,Tier 3
+C02706,Karnataka,South,Tier 1
+C02707,Telangana,South,Tier 1
+C02708,Maharashtra,West,Tier 2
+C02709,Uttar Pradesh,North,Tier 3
+C02710,Bihar,East,Tier 3
+C02711,Tamil Nadu,South,Tier 3
+C02712,Tamil Nadu,South,Tier 2
+C02713,Karnataka,South,Tier 2
+C02714,Karnataka,South,Tier 1
+C02715,Tamil Nadu,South,Tier 2
+C02716,Karnataka,South,Tier 1
+C02717,Jharkhand,East,Tier 1
+C02718,West Bengal,East,Tier 1
+C02719,Delhi,North,Tier 2
+C02720,Gujarat,West,Tier 2
+C02721,West Bengal,East,Tier 3
+C02722,Bihar,East,Tier 3
+C02723,Maharashtra,West,Tier 1
+C02724,Karnataka,South,Tier 1
+C02725,Telangana,South,Tier 1
+C02726,Tamil Nadu,South,Tier 1
+C02727,Gujarat,West,Tier 1
+C02728,Gujarat,West,Tier 1
+C02729,Gujarat,West,Tier 2
+C02730,Jharkhand,East,Tier 3
+C02731,Meghalaya,Northeast,Tier 3
+C02732,West Bengal,East,Tier 1
+C02733,Jharkhand,East,Tier 2
+C02734,Uttar Pradesh,North,Tier 3
+C02735,Delhi,North,Tier 1
+C02736,Tamil Nadu,South,Tier 1
+C02737,Gujarat,West,Tier 2
+C02738,Karnataka,South,Tier 1
+C02739,Gujarat,West,Tier 2
+C02740,Punjab,North,Tier 3
+C02741,Maharashtra,West,Tier 1
+C02742,Telangana,South,Tier 1
+C02743,Telangana,South,Tier 3
+C02744,Assam,Northeast,Tier 3
+C02745,West Bengal,East,Tier 1
+C02746,Uttar Pradesh,North,Tier 1
+C02747,West Bengal,East,Tier 3
+C02748,Bihar,East,Tier 1
+C02749,Kerala,South,Tier 3
+C02750,Jharkhand,East,Tier 3
+C02751,Delhi,North,Tier 1
+C02752,Maharashtra,West,Tier 1
+C02753,Jharkhand,East,Tier 3
+C02754,Delhi,North,Tier 1
+C02755,Madhya Pradesh,Central,Tier 3
+C02756,Telangana,South,Tier 1
+C02757,Karnataka,South,Tier 2
+C02758,Karnataka,South,Tier 1
+C02759,Telangana,South,Tier 3
+C02760,Tamil Nadu,South,Tier 1
+C02761,Madhya Pradesh,Central,Tier 2
+C02762,Uttar Pradesh,North,Tier 1
+C02763,Uttar Pradesh,North,Tier 1
+C02764,West Bengal,East,Tier 3
+C02765,Karnataka,South,Tier 1
+C02766,Gujarat,West,Tier 2
+C02767,Maharashtra,West,Tier 1
+C02768,Kerala,South,Tier 2
+C02769,West Bengal,East,Tier 1
+C02770,Karnataka,South,Tier 1
+C02771,Kerala,South,Tier 3
+C02772,Karnataka,South,Tier 1
+C02773,Telangana,South,Tier 1
+C02774,Maharashtra,West,Tier 1
+C02775,Uttar Pradesh,North,Tier 2
+C02776,Meghalaya,Northeast,Tier 3
+C02777,Assam,Northeast,Tier 3
+C02778,Maharashtra,West,Tier 1
+C02779,Telangana,South,Tier 1
+C02780,Delhi,North,Tier 1
+C02781,Telangana,South,Tier 1
+C02782,Madhya Pradesh,Central,Tier 1
+C02783,Uttar Pradesh,North,Tier 3
+C02784,Madhya Pradesh,Central,Tier 3
+C02785,Delhi,North,Tier 1
+C02786,Delhi,North,Tier 1
+C02787,Maharashtra,West,Tier 1
+C02788,Jharkhand,East,Tier 1
+C02789,Jharkhand,East,Tier 2
+C02790,Chhattisgarh,Central,Tier 1
+C02791,Karnataka,South,Tier 1
+C02792,Gujarat,West,Tier 1
+C02793,Bihar,East,Tier 2
+C02794,Delhi,North,Tier 1
+C02795,Kerala,South,Tier 3
+C02796,Uttar Pradesh,North,Tier 2
+C02797,Karnataka,South,Tier 1
+C02798,Delhi,North,Tier 1
+C02799,Tamil Nadu,South,Tier 3
+C02800,Karnataka,South,Tier 2
+C02801,Maharashtra,West,Tier 2
+C02802,Maharashtra,West,Tier 1
+C02803,Jharkhand,East,Tier 2
+C02804,Tamil Nadu,South,Tier 1
+C02805,Bihar,East,Tier 2
+C02806,Jharkhand,East,Tier 3
+C02807,Madhya Pradesh,Central,Tier 3
+C02808,Kerala,South,Tier 2
+C02809,Tamil Nadu,South,Tier 1
+C02810,Uttar Pradesh,North,Tier 3
+C02811,Telangana,South,Tier 1
+C02812,Maharashtra,West,Tier 2
+C02813,Uttar Pradesh,North,Tier 2
+C02814,Bihar,East,Tier 3
+C02815,Jharkhand,East,Tier 1
+C02816,Kerala,South,Tier 2
+C02817,Assam,Northeast,Tier 3
+C02818,Maharashtra,West,Tier 1
+C02819,Maharashtra,West,Tier 2
+C02820,Bihar,East,Tier 3
+C02821,Jharkhand,East,Tier 3
+C02822,Maharashtra,West,Tier 1
+C02823,Jharkhand,East,Tier 3
+C02824,Bihar,East,Tier 2
+C02825,West Bengal,East,Tier 1
+C02826,Maharashtra,West,Tier 2
+C02827,Telangana,South,Tier 1
+C02828,Madhya Pradesh,Central,Tier 1
+C02829,Tamil Nadu,South,Tier 2
+C02830,Bihar,East,Tier 2
+C02831,Maharashtra,West,Tier 1
+C02832,Uttar Pradesh,North,Tier 2
+C02833,Punjab,North,Tier 1
+C02834,Uttar Pradesh,North,Tier 3
+C02835,Kerala,South,Tier 3
+C02836,Assam,Northeast,Tier 1
+C02837,Jharkhand,East,Tier 3
+C02838,Jharkhand,East,Tier 3
+C02839,Telangana,South,Tier 1
+C02840,Maharashtra,West,Tier 2
+C02841,Maharashtra,West,Tier 1
+C02842,Maharashtra,West,Tier 3
+C02843,Uttar Pradesh,North,Tier 3
+C02844,Chhattisgarh,Central,Tier 2
+C02845,Delhi,North,Tier 1
+C02846,Telangana,South,Tier 2
+C02847,Maharashtra,West,Tier 1
+C02848,Maharashtra,West,Tier 2
+C02849,Karnataka,South,Tier 1
+C02850,Maharashtra,West,Tier 1
+C02851,Uttar Pradesh,North,Tier 1
+C02852,Karnataka,South,Tier 1
+C02853,Maharashtra,West,Tier 1
+C02854,Maharashtra,West,Tier 1
+C02855,Chhattisgarh,Central,Tier 2
+C02856,Maharashtra,West,Tier 1
+C02857,Tamil Nadu,South,Tier 3
+C02858,Gujarat,West,Tier 3
+C02859,Bihar,East,Tier 3
+C02860,West Bengal,East,Tier 3
+C02861,Tamil Nadu,South,Tier 1
+C02862,Tamil Nadu,South,Tier 1
+C02863,Jharkhand,East,Tier 1
+C02864,Chhattisgarh,Central,Tier 2
+C02865,Tamil Nadu,South,Tier 3
+C02866,Maharashtra,West,Tier 1
+C02867,Delhi,North,Tier 1
+C02868,Karnataka,South,Tier 1
+C02869,Maharashtra,West,Tier 1
+C02870,Madhya Pradesh,Central,Tier 2
+C02871,Odisha,East,Tier 3
+C02872,Karnataka,South,Tier 1
+C02873,Chhattisgarh,Central,Tier 3
+C02874,Delhi,North,Tier 1
+C02875,Maharashtra,West,Tier 1
+C02876,Punjab,North,Tier 3
+C02877,Uttar Pradesh,North,Tier 2
+C02878,Assam,Northeast,Tier 3
+C02879,Uttar Pradesh,North,Tier 1
+C02880,Karnataka,South,Tier 3
+C02881,Maharashtra,West,Tier 1
+C02882,Tamil Nadu,South,Tier 1
+C02883,Delhi,North,Tier 1
+C02884,West Bengal,East,Tier 2
+C02885,Bihar,East,Tier 2
+C02886,Karnataka,South,Tier 1
+C02887,Odisha,East,Tier 3
+C02888,Maharashtra,West,Tier 1
+C02889,Odisha,East,Tier 2
+C02890,Telangana,South,Tier 1
+C02891,Uttar Pradesh,North,Tier 2
+C02892,Jharkhand,East,Tier 2
+C02893,Tamil Nadu,South,Tier 3
+C02894,Kerala,South,Tier 2
+C02895,Delhi,North,Tier 1
+C02896,West Bengal,East,Tier 2
+C02897,Punjab,North,Tier 2
+C02898,Karnataka,South,Tier 1
+C02899,Karnataka,South,Tier 1
+C02900,Maharashtra,West,Tier 1
+C02901,West Bengal,East,Tier 2
+C02902,Chhattisgarh,Central,Tier 2
+C02903,Tamil Nadu,South,Tier 2
+C02904,Bihar,East,Tier 2
+C02905,Delhi,North,Tier 1
+C02906,Uttar Pradesh,North,Tier 1
+C02907,Kerala,South,Tier 3
+C02908,Uttar Pradesh,North,Tier 2
+C02909,Maharashtra,West,Tier 2
+C02910,Delhi,North,Tier 1
+C02911,Odisha,East,Tier 1
+C02912,Tamil Nadu,South,Tier 3
+C02913,Karnataka,South,Tier 1
+C02914,Gujarat,West,Tier 2
+C02915,Maharashtra,West,Tier 1
+C02916,Delhi,North,Tier 1
+C02917,Punjab,North,Tier 3
+C02918,Telangana,South,Tier 1
+C02919,Kerala,South,Tier 1
+C02920,Gujarat,West,Tier 2
+C02921,West Bengal,East,Tier 3
+C02922,Maharashtra,West,Tier 1
+C02923,Uttar Pradesh,North,Tier 2
+C02924,Assam,Northeast,Tier 3
+C02925,Punjab,North,Tier 3
+C02926,Odisha,East,Tier 3
+C02927,Telangana,South,Tier 1
+C02928,Punjab,North,Tier 2
+C02929,Karnataka,South,Tier 1
+C02930,Tamil Nadu,South,Tier 2
+C02931,Uttar Pradesh,North,Tier 2
+C02932,Uttar Pradesh,North,Tier 3
+C02933,Delhi,North,Tier 1
+C02934,Odisha,East,Tier 3
+C02935,Maharashtra,West,Tier 1
+C02936,Tamil Nadu,South,Tier 1
+C02937,Gujarat,West,Tier 2
+C02938,Uttar Pradesh,North,Tier 2
+C02939,Assam,Northeast,Tier 3
+C02940,Delhi,North,Tier 1
+C02941,Uttar Pradesh,North,Tier 2
+C02942,Telangana,South,Tier 1
+C02943,West Bengal,East,Tier 3
+C02944,West Bengal,East,Tier 3
+C02945,Maharashtra,West,Tier 1
+C02946,Tamil Nadu,South,Tier 1
+C02947,Kerala,South,Tier 3
+C02948,Jharkhand,East,Tier 2
+C02949,Kerala,South,Tier 1
+C02950,Bihar,East,Tier 1
+C02951,Delhi,North,Tier 1
+C02952,Jharkhand,East,Tier 3
+C02953,Kerala,South,Tier 1
+C02954,Assam,Northeast,Tier 2
+C02955,Maharashtra,West,Tier 1
+C02956,West Bengal,East,Tier 2
+C02957,Assam,Northeast,Tier 3
+C02958,Tamil Nadu,South,Tier 3
+C02959,Maharashtra,West,Tier 1
+C02960,Tamil Nadu,South,Tier 1
+C02961,Punjab,North,Tier 3
+C02962,Bihar,East,Tier 1
+C02963,Punjab,North,Tier 3
+C02964,Punjab,North,Tier 3
+C02965,Jharkhand,East,Tier 2
+C02966,Karnataka,South,Tier 1
+C02967,Kerala,South,Tier 3
+C02968,Chhattisgarh,Central,Tier 3
+C02969,Odisha,East,Tier 3
+C02970,Uttar Pradesh,North,Tier 2
+C02971,Punjab,North,Tier 1
+C02972,West Bengal,East,Tier 1
+C02973,Karnataka,South,Tier 1
+C02974,Madhya Pradesh,Central,Tier 3
+C02975,Uttar Pradesh,North,Tier 1
+C02976,Bihar,East,Tier 1
+C02977,Assam,Northeast,Tier 3
+C02978,Delhi,North,Tier 1
+C02979,Odisha,East,Tier 1
+C02980,Bihar,East,Tier 2
+C02981,Maharashtra,West,Tier 1
+C02982,Maharashtra,West,Tier 1
+C02983,Bihar,East,Tier 3
+C02984,Bihar,East,Tier 3
+C02985,Maharashtra,West,Tier 1
+C02986,Maharashtra,West,Tier 1
+C02987,Karnataka,South,Tier 2
+C02988,Maharashtra,West,Tier 1
+C02989,Jharkhand,East,Tier 1
+C02990,West Bengal,East,Tier 1
+C02991,Gujarat,West,Tier 1
+C02992,Kerala,South,Tier 1
+C02993,Tamil Nadu,South,Tier 3
+C02994,West Bengal,East,Tier 1
+C02995,Jharkhand,East,Tier 2
+C02996,Uttar Pradesh,North,Tier 3
+C02997,Gujarat,West,Tier 1
+C02998,Karnataka,South,Tier 1
+C02999,Uttar Pradesh,North,Tier 3
+C03000,Telangana,South,Tier 3
+C03001,West Bengal,East,Tier 2
+C03002,Uttar Pradesh,North,Tier 1
+C03003,Jharkhand,East,Tier 2
+C03004,Chhattisgarh,Central,Tier 2
+C03005,Delhi,North,Tier 1
+C03006,Madhya Pradesh,Central,Tier 3
+C03007,Tamil Nadu,South,Tier 1
+C03008,Tamil Nadu,South,Tier 2
+C03009,Tamil Nadu,South,Tier 2
+C03010,Maharashtra,West,Tier 1
+C03011,Gujarat,West,Tier 3
+C03012,Odisha,East,Tier 2
+C03013,Kerala,South,Tier 1
+C03014,Uttar Pradesh,North,Tier 1
+C03015,Maharashtra,West,Tier 1
+C03016,Gujarat,West,Tier 1
+C03017,Uttar Pradesh,North,Tier 2
+C03018,Tamil Nadu,South,Tier 1
+C03019,Madhya Pradesh,Central,Tier 3
+C03020,Telangana,South,Tier 1
+C03021,Kerala,South,Tier 3
+C03022,Gujarat,West,Tier 2
+C03023,Delhi,North,Tier 1
+C03024,Maharashtra,West,Tier 1
+C03025,Delhi,North,Tier 1
+C03026,Karnataka,South,Tier 1
+C03027,West Bengal,East,Tier 3
+C03028,Jharkhand,East,Tier 1
+C03029,Uttar Pradesh,North,Tier 2
+C03030,Uttar Pradesh,North,Tier 1
+C03031,Uttar Pradesh,North,Tier 3
+C03032,Meghalaya,Northeast,Tier 3
+C03033,Punjab,North,Tier 3
+C03034,Telangana,South,Tier 3
+C03035,Gujarat,West,Tier 2
+C03036,Madhya Pradesh,Central,Tier 3
+C03037,West Bengal,East,Tier 2
+C03038,Uttar Pradesh,North,Tier 3
+C03039,Punjab,North,Tier 3
+C03040,Karnataka,South,Tier 1
+C03041,Madhya Pradesh,Central,Tier 1
+C03042,Madhya Pradesh,Central,Tier 3
+C03043,Chhattisgarh,Central,Tier 1
+C03044,Odisha,East,Tier 3
+C03045,Maharashtra,West,Tier 2
+C03046,Maharashtra,West,Tier 1
+C03047,Kerala,South,Tier 2
+C03048,Punjab,North,Tier 3
+C03049,Gujarat,West,Tier 1
+C03050,Karnataka,South,Tier 1
+C03051,Tamil Nadu,South,Tier 2
+C03052,Maharashtra,West,Tier 2
+C03053,Tamil Nadu,South,Tier 1
+C03054,Punjab,North,Tier 2
+C03055,Tamil Nadu,South,Tier 3
+C03056,Karnataka,South,Tier 3
+C03057,Kerala,South,Tier 1
+C03058,Maharashtra,West,Tier 1
+C03059,Delhi,North,Tier 1
+C03060,Punjab,North,Tier 1
+C03061,Uttar Pradesh,North,Tier 3
+C03062,Uttar Pradesh,North,Tier 3
+C03063,Telangana,South,Tier 1
+C03064,Punjab,North,Tier 3
+C03065,Maharashtra,West,Tier 1
+C03066,Bihar,East,Tier 2
+C03067,Tamil Nadu,South,Tier 3
+C03068,Madhya Pradesh,Central,Tier 2
+C03069,Telangana,South,Tier 3
+C03070,Telangana,South,Tier 3
+C03071,Tamil Nadu,South,Tier 2
+C03072,Jharkhand,East,Tier 2
+C03073,West Bengal,East,Tier 1
+C03074,Delhi,North,Tier 1
+C03075,Karnataka,South,Tier 3
+C03076,West Bengal,East,Tier 2
+C03077,Delhi,North,Tier 1
+C03078,Delhi,North,Tier 1
+C03079,Jharkhand,East,Tier 2
+C03080,Gujarat,West,Tier 3
+C03081,Maharashtra,West,Tier 2
+C03082,Gujarat,West,Tier 1
+C03083,Uttar Pradesh,North,Tier 3
+C03084,Jharkhand,East,Tier 3
+C03085,West Bengal,East,Tier 3
+C03086,Maharashtra,West,Tier 2
+C03087,West Bengal,East,Tier 3
+C03088,Punjab,North,Tier 1
+C03089,Odisha,East,Tier 3
+C03090,Uttar Pradesh,North,Tier 3
+C03091,Telangana,South,Tier 3
+C03092,Delhi,North,Tier 1
+C03093,Tamil Nadu,South,Tier 2
+C03094,Uttar Pradesh,North,Tier 1
+C03095,Delhi,North,Tier 1
+C03096,Bihar,East,Tier 1
+C03097,Karnataka,South,Tier 1
+C03098,Bihar,East,Tier 3
+C03099,Karnataka,South,Tier 2
+C03100,Uttar Pradesh,North,Tier 3
+C03101,Gujarat,West,Tier 2
+C03102,West Bengal,East,Tier 1
+C03103,Telangana,South,Tier 2
+C03104,Gujarat,West,Tier 2
+C03105,Telangana,South,Tier 2
+C03106,Uttar Pradesh,North,Tier 3
+C03107,West Bengal,East,Tier 2
+C03108,Chhattisgarh,Central,Tier 3
+C03109,Karnataka,South,Tier 1
+C03110,Gujarat,West,Tier 2
+C03111,Delhi,North,Tier 1
+C03112,Maharashtra,West,Tier 1
+C03113,Meghalaya,Northeast,Tier 3
+C03114,Punjab,North,Tier 1
+C03115,Uttar Pradesh,North,Tier 2
+C03116,Maharashtra,West,Tier 1
+C03117,Odisha,East,Tier 2
+C03118,Punjab,North,Tier 3
+C03119,Maharashtra,West,Tier 1
+C03120,Meghalaya,Northeast,Tier 3
+C03121,Kerala,South,Tier 2
+C03122,Uttar Pradesh,North,Tier 3
+C03123,Maharashtra,West,Tier 2
+C03124,Karnataka,South,Tier 2
+C03125,Tamil Nadu,South,Tier 1
+C03126,Maharashtra,West,Tier 1
+C03127,Karnataka,South,Tier 2
+C03128,Maharashtra,West,Tier 1
+C03129,Madhya Pradesh,Central,Tier 1
+C03130,Telangana,South,Tier 1
+C03131,Bihar,East,Tier 2
+C03132,Maharashtra,West,Tier 3
+C03133,Assam,Northeast,Tier 2
+C03134,Tamil Nadu,South,Tier 1
+C03135,Uttar Pradesh,North,Tier 1
+C03136,Telangana,South,Tier 1
+C03137,Telangana,South,Tier 1
+C03138,Kerala,South,Tier 1
+C03139,West Bengal,East,Tier 1
+C03140,Madhya Pradesh,Central,Tier 2
+C03141,Maharashtra,West,Tier 1
+C03142,Karnataka,South,Tier 2
+C03143,Maharashtra,West,Tier 2
+C03144,Maharashtra,West,Tier 1
+C03145,Delhi,North,Tier 1
+C03146,Delhi,North,Tier 1
+C03147,Madhya Pradesh,Central,Tier 1
+C03148,Maharashtra,West,Tier 2
+C03149,Maharashtra,West,Tier 3
+C03150,Kerala,South,Tier 3
+C03151,Gujarat,West,Tier 1
+C03152,Delhi,North,Tier 1
+C03153,Karnataka,South,Tier 1
+C03154,Punjab,North,Tier 2
+C03155,Assam,Northeast,Tier 1
+C03156,Karnataka,South,Tier 1
+C03157,Karnataka,South,Tier 1
+C03158,Gujarat,West,Tier 1
+C03159,Madhya Pradesh,Central,Tier 2
+C03160,West Bengal,East,Tier 1
+C03161,Tamil Nadu,South,Tier 3
+C03162,Kerala,South,Tier 1
+C03163,West Bengal,East,Tier 2
+C03164,Jharkhand,East,Tier 3
+C03165,Delhi,North,Tier 1
+C03166,West Bengal,East,Tier 3
+C03167,Madhya Pradesh,Central,Tier 2
+C03168,Uttar Pradesh,North,Tier 2
+C03169,Delhi,North,Tier 1
+C03170,Maharashtra,West,Tier 2
+C03171,Uttar Pradesh,North,Tier 2
+C03172,Assam,Northeast,Tier 3
+C03173,Tamil Nadu,South,Tier 3
+C03174,Telangana,South,Tier 1
+C03175,West Bengal,East,Tier 2
+C03176,Uttar Pradesh,North,Tier 2
+C03177,Maharashtra,West,Tier 1
+C03178,Delhi,North,Tier 1
+C03179,Uttar Pradesh,North,Tier 3
+C03180,Delhi,North,Tier 2
+C03181,Jharkhand,East,Tier 1
+C03182,Delhi,North,Tier 1
+C03183,Karnataka,South,Tier 1
+C03184,Karnataka,South,Tier 1
+C03185,Maharashtra,West,Tier 1
+C03186,West Bengal,East,Tier 1
+C03187,Kerala,South,Tier 1
+C03188,Telangana,South,Tier 2
+C03189,Uttar Pradesh,North,Tier 2
+C03190,Tamil Nadu,South,Tier 1
+C03191,Gujarat,West,Tier 1
+C03192,Karnataka,South,Tier 1
+C03193,Karnataka,South,Tier 1
+C03194,Delhi,North,Tier 1
+C03195,Meghalaya,Northeast,Tier 3
+C03196,Gujarat,West,Tier 3
+C03197,Gujarat,West,Tier 3
+C03198,Kerala,South,Tier 1
+C03199,Gujarat,West,Tier 2
+C03200,Karnataka,South,Tier 3
+C03201,Tamil Nadu,South,Tier 1
+C03202,Uttar Pradesh,North,Tier 3
+C03203,West Bengal,East,Tier 2
+C03204,Uttar Pradesh,North,Tier 3
+C03205,Delhi,North,Tier 1
+C03206,Maharashtra,West,Tier 1
+C03207,Jharkhand,East,Tier 3
+C03208,West Bengal,East,Tier 2
+C03209,Delhi,North,Tier 1
+C03210,Punjab,North,Tier 2
+C03211,Madhya Pradesh,Central,Tier 2
+C03212,Assam,Northeast,Tier 2
+C03213,Jharkhand,East,Tier 3
+C03214,Punjab,North,Tier 3
+C03215,Uttar Pradesh,North,Tier 2
+C03216,West Bengal,East,Tier 2
+C03217,Jharkhand,East,Tier 2
+C03218,Assam,Northeast,Tier 3
+C03219,Karnataka,South,Tier 1
+C03220,Karnataka,South,Tier 1
+C03221,Maharashtra,West,Tier 2
+C03222,Bihar,East,Tier 3
+C03223,Tamil Nadu,South,Tier 2
+C03224,Bihar,East,Tier 3
+C03225,Karnataka,South,Tier 2
+C03226,Delhi,North,Tier 1
+C03227,Madhya Pradesh,Central,Tier 3
+C03228,Odisha,East,Tier 3
+C03229,Punjab,North,Tier 2
+C03230,Kerala,South,Tier 1
+C03231,Uttar Pradesh,North,Tier 2
+C03232,Karnataka,South,Tier 1
+C03233,Bihar,East,Tier 2
+C03234,Delhi,North,Tier 1
+C03235,Tamil Nadu,South,Tier 2
+C03236,Uttar Pradesh,North,Tier 2
+C03237,Gujarat,West,Tier 1
+C03238,Bihar,East,Tier 3
+C03239,Uttar Pradesh,North,Tier 2
+C03240,Delhi,North,Tier 1
+C03241,Odisha,East,Tier 2
+C03242,Karnataka,South,Tier 3
+C03243,Madhya Pradesh,Central,Tier 2
+C03244,West Bengal,East,Tier 1
+C03245,Kerala,South,Tier 2
+C03246,Madhya Pradesh,Central,Tier 2
+C03247,Maharashtra,West,Tier 2
+C03248,West Bengal,East,Tier 3
+C03249,Bihar,East,Tier 3
+C03250,Karnataka,South,Tier 2
+C03251,Assam,Northeast,Tier 2
+C03252,Bihar,East,Tier 3
+C03253,Bihar,East,Tier 3
+C03254,Uttar Pradesh,North,Tier 2
+C03255,Tamil Nadu,South,Tier 2
+C03256,Madhya Pradesh,Central,Tier 3
+C03257,Uttar Pradesh,North,Tier 2
+C03258,Bihar,East,Tier 3
+C03259,Tamil Nadu,South,Tier 1
+C03260,Uttar Pradesh,North,Tier 3
+C03261,Tamil Nadu,South,Tier 3
+C03262,Jharkhand,East,Tier 3
+C03263,Madhya Pradesh,Central,Tier 3
+C03264,West Bengal,East,Tier 3
+C03265,Karnataka,South,Tier 2
+C03266,Delhi,North,Tier 1
+C03267,Uttar Pradesh,North,Tier 2
+C03268,Madhya Pradesh,Central,Tier 2
+C03269,Uttar Pradesh,North,Tier 2
+C03270,Uttar Pradesh,North,Tier 3
+C03271,Uttar Pradesh,North,Tier 2
+C03272,Chhattisgarh,Central,Tier 1
+C03273,Karnataka,South,Tier 2
+C03274,Maharashtra,West,Tier 3
+C03275,Kerala,South,Tier 3
+C03276,Punjab,North,Tier 1
+C03277,Kerala,South,Tier 1
+C03278,Tamil Nadu,South,Tier 3
+C03279,Delhi,North,Tier 1
+C03280,Karnataka,South,Tier 1
+C03281,Maharashtra,West,Tier 1
+C03282,Tamil Nadu,South,Tier 1
+C03283,Assam,Northeast,Tier 3
+C03284,Uttar Pradesh,North,Tier 3
+C03285,Delhi,North,Tier 1
+C03286,Maharashtra,West,Tier 1
+C03287,Uttar Pradesh,North,Tier 2
+C03288,Punjab,North,Tier 2
+C03289,Kerala,South,Tier 1
+C03290,Delhi,North,Tier 1
+C03291,Maharashtra,West,Tier 1
+C03292,Delhi,North,Tier 1
+C03293,Bihar,East,Tier 2
+C03294,Bihar,East,Tier 1
+C03295,Tamil Nadu,South,Tier 1
+C03296,Maharashtra,West,Tier 3
+C03297,Karnataka,South,Tier 1
+C03298,Karnataka,South,Tier 3
+C03299,Punjab,North,Tier 3
+C03300,Assam,Northeast,Tier 3
+C03301,Maharashtra,West,Tier 3
+C03302,Odisha,East,Tier 2
+C03303,Uttar Pradesh,North,Tier 2
+C03304,Bihar,East,Tier 2
+C03305,Punjab,North,Tier 2
+C03306,Tamil Nadu,South,Tier 1
+C03307,Assam,Northeast,Tier 3
+C03308,Delhi,North,Tier 1
+C03309,Bihar,East,Tier 3
+C03310,West Bengal,East,Tier 1
+C03311,Punjab,North,Tier 2
+C03312,Maharashtra,West,Tier 1
+C03313,Uttar Pradesh,North,Tier 1
+C03314,Assam,Northeast,Tier 2
+C03315,West Bengal,East,Tier 2
+C03316,Gujarat,West,Tier 2
+C03317,Maharashtra,West,Tier 3
+C03318,Maharashtra,West,Tier 1
+C03319,Maharashtra,West,Tier 3
+C03320,Punjab,North,Tier 1
+C03321,Maharashtra,West,Tier 1
+C03322,Delhi,North,Tier 1
+C03323,Delhi,North,Tier 1
+C03324,Telangana,South,Tier 1
+C03325,Gujarat,West,Tier 2
+C03326,Meghalaya,Northeast,Tier 2
+C03327,Uttar Pradesh,North,Tier 3
+C03328,Punjab,North,Tier 2
+C03329,Kerala,South,Tier 3
+C03330,Maharashtra,West,Tier 1
+C03331,Uttar Pradesh,North,Tier 3
+C03332,Assam,Northeast,Tier 3
+C03333,Maharashtra,West,Tier 2
+C03334,Punjab,North,Tier 2
+C03335,Odisha,East,Tier 3
+C03336,Telangana,South,Tier 1
+C03337,Uttar Pradesh,North,Tier 2
+C03338,Chhattisgarh,Central,Tier 3
+C03339,Jharkhand,East,Tier 3
+C03340,Karnataka,South,Tier 3
+C03341,Assam,Northeast,Tier 1
+C03342,Bihar,East,Tier 3
+C03343,Uttar Pradesh,North,Tier 3
+C03344,Uttar Pradesh,North,Tier 2
+C03345,Madhya Pradesh,Central,Tier 3
+C03346,Kerala,South,Tier 1
+C03347,Telangana,South,Tier 1
+C03348,Karnataka,South,Tier 2
+C03349,Bihar,East,Tier 2
+C03350,West Bengal,East,Tier 2
+C03351,Bihar,East,Tier 3
+C03352,Karnataka,South,Tier 3
+C03353,Madhya Pradesh,Central,Tier 3
+C03354,Kerala,South,Tier 2
+C03355,Maharashtra,West,Tier 1
+C03356,Uttar Pradesh,North,Tier 3
+C03357,Tamil Nadu,South,Tier 1
+C03358,Madhya Pradesh,Central,Tier 2
+C03359,Kerala,South,Tier 2
+C03360,Kerala,South,Tier 3
+C03361,Bihar,East,Tier 3
+C03362,Karnataka,South,Tier 3
+C03363,West Bengal,East,Tier 3
+C03364,Bihar,East,Tier 2
+C03365,Maharashtra,West,Tier 2
+C03366,Madhya Pradesh,Central,Tier 2
+C03367,Maharashtra,West,Tier 1
+C03368,Uttar Pradesh,North,Tier 3
+C03369,Maharashtra,West,Tier 1
+C03370,Uttar Pradesh,North,Tier 1
+C03371,Tamil Nadu,South,Tier 1
+C03372,Delhi,North,Tier 1
+C03373,Maharashtra,West,Tier 3
+C03374,Maharashtra,West,Tier 1
+C03375,Tamil Nadu,South,Tier 1
+C03376,Karnataka,South,Tier 1
+C03377,Maharashtra,West,Tier 1
+C03378,Assam,Northeast,Tier 3
+C03379,West Bengal,East,Tier 3
+C03380,Uttar Pradesh,North,Tier 2
+C03381,Maharashtra,West,Tier 2
+C03382,Delhi,North,Tier 1
+C03383,Assam,Northeast,Tier 2
+C03384,Punjab,North,Tier 1
+C03385,Kerala,South,Tier 2
+C03386,Karnataka,South,Tier 1
+C03387,Maharashtra,West,Tier 1
+C03388,Karnataka,South,Tier 1
+C03389,Kerala,South,Tier 3
+C03390,Uttar Pradesh,North,Tier 2
+C03391,Madhya Pradesh,Central,Tier 2
+C03392,Karnataka,South,Tier 1
+C03393,Uttar Pradesh,North,Tier 3
+C03394,Maharashtra,West,Tier 1
+C03395,Jharkhand,East,Tier 3
+C03396,Uttar Pradesh,North,Tier 1
+C03397,Uttar Pradesh,North,Tier 2
+C03398,Delhi,North,Tier 1
+C03399,Bihar,East,Tier 2
+C03400,Kerala,South,Tier 3
+C03401,Delhi,North,Tier 1
+C03402,Kerala,South,Tier 1
+C03403,Tamil Nadu,South,Tier 2
+C03404,Maharashtra,West,Tier 2
+C03405,West Bengal,East,Tier 3
+C03406,Telangana,South,Tier 1
+C03407,Bihar,East,Tier 2
+C03408,Delhi,North,Tier 1
+C03409,Maharashtra,West,Tier 3
+C03410,Assam,Northeast,Tier 1
+C03411,Jharkhand,East,Tier 2
+C03412,Odisha,East,Tier 3
+C03413,Telangana,South,Tier 1
+C03414,Karnataka,South,Tier 1
+C03415,West Bengal,East,Tier 1
+C03416,Gujarat,West,Tier 2
+C03417,West Bengal,East,Tier 3
+C03418,Assam,Northeast,Tier 2
+C03419,Maharashtra,West,Tier 3
+C03420,Madhya Pradesh,Central,Tier 3
+C03421,West Bengal,East,Tier 2
+C03422,Delhi,North,Tier 1
+C03423,Maharashtra,West,Tier 2
+C03424,Bihar,East,Tier 3
+C03425,Bihar,East,Tier 3
+C03426,Assam,Northeast,Tier 3
+C03427,Maharashtra,West,Tier 2
+C03428,Bihar,East,Tier 2
+C03429,Uttar Pradesh,North,Tier 1
+C03430,Punjab,North,Tier 1
+C03431,Punjab,North,Tier 2
+C03432,Uttar Pradesh,North,Tier 2
+C03433,Uttar Pradesh,North,Tier 2
+C03434,Karnataka,South,Tier 1
+C03435,Bihar,East,Tier 3
+C03436,Karnataka,South,Tier 1
+C03437,Odisha,East,Tier 3
+C03438,Karnataka,South,Tier 3
+C03439,Uttar Pradesh,North,Tier 2
+C03440,Delhi,North,Tier 1
+C03441,West Bengal,East,Tier 1
+C03442,Karnataka,South,Tier 1
+C03443,Gujarat,West,Tier 2
+C03444,Bihar,East,Tier 3
+C03445,Karnataka,South,Tier 1
+C03446,Maharashtra,West,Tier 1
+C03447,Delhi,North,Tier 1
+C03448,Madhya Pradesh,Central,Tier 2
+C03449,Maharashtra,West,Tier 1
+C03450,Punjab,North,Tier 3
+C03451,West Bengal,East,Tier 3
+C03452,Delhi,North,Tier 1
+C03453,Maharashtra,West,Tier 1
+C03454,Gujarat,West,Tier 3
+C03455,Telangana,South,Tier 1
+C03456,Maharashtra,West,Tier 2
+C03457,Uttar Pradesh,North,Tier 1
+C03458,Gujarat,West,Tier 1
+C03459,Uttar Pradesh,North,Tier 2
+C03460,Gujarat,West,Tier 1
+C03461,Maharashtra,West,Tier 1
+C03462,Delhi,North,Tier 1
+C03463,Karnataka,South,Tier 1
+C03464,Delhi,North,Tier 1
+C03465,Chhattisgarh,Central,Tier 3
+C03466,Madhya Pradesh,Central,Tier 2
+C03467,Bihar,East,Tier 3
+C03468,Uttar Pradesh,North,Tier 1
+C03469,Delhi,North,Tier 1
+C03470,Uttar Pradesh,North,Tier 3
+C03471,Tamil Nadu,South,Tier 1
+C03472,Telangana,South,Tier 2
+C03473,Tamil Nadu,South,Tier 1
+C03474,Karnataka,South,Tier 2
+C03475,Telangana,South,Tier 1
+C03476,Uttar Pradesh,North,Tier 3
+C03477,Madhya Pradesh,Central,Tier 3
+C03478,Karnataka,South,Tier 3
+C03479,Telangana,South,Tier 1
+C03480,Bihar,East,Tier 3
+C03481,Odisha,East,Tier 2
+C03482,Uttar Pradesh,North,Tier 3
+C03483,Telangana,South,Tier 1
+C03484,Telangana,South,Tier 1
+C03485,Odisha,East,Tier 3
+C03486,Delhi,North,Tier 1
+C03487,Odisha,East,Tier 3
+C03488,Telangana,South,Tier 2
+C03489,Telangana,South,Tier 2
+C03490,Karnataka,South,Tier 3
+C03491,Tamil Nadu,South,Tier 3
+C03492,Uttar Pradesh,North,Tier 3
+C03493,Karnataka,South,Tier 1
+C03494,Delhi,North,Tier 1
+C03495,Bihar,East,Tier 1
+C03496,Tamil Nadu,South,Tier 1
+C03497,Punjab,North,Tier 3
+C03498,Chhattisgarh,Central,Tier 3
+C03499,Karnataka,South,Tier 1
+C03500,Tamil Nadu,South,Tier 3
