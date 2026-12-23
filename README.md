@@ -34,9 +34,4 @@ Analyse order fulfilment, delivery delays, cancellations and returns; find deliv
 4. Cut COD cancellations with order confirmation and small prepaid incentives.
 5. Improve size guides and product images for Fashion and Footwear.
 
-## Interview questions to prepare
-- How did you define "late delivery" and "return rate"? (late = actual > promised, delivered orders; return rate = returned / delivered)
-- Why is the return-rate denominator delivered orders, not total orders?
-- Walk me through your window-function query (Q4: RANK over late % by state).
-- Why does AVERAGE ignore blanks, and how many orders have reviews? (about 65%)
-- How would the analysis change with real data (missing values, duplicates, timezone/date issues)?
+
